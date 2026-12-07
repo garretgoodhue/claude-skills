@@ -1,9 +1,0 @@
-{
-  "name": "garret-skills",
-  "description": "Garret Goodhue's Claude skills for design work, portfolio writing and interview prep.",
-  "version": "1.0.0",
-  "author": { "name": "Garret Goodhue", "url": "https://garretgoodhue.com" },
-  "homepage": "https://github.com/garretgoodhue/claude-skills",
-  "repository": "https://github.com/garretgoodhue/claude-skills",
-  "license": "MIT"
-}

@@ -3,19 +3,10 @@
 Skills I built for Claude to help with my design work, portfolio and job search.
 Each one is a `SKILL.md` file with plain instructions Claude follows.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add garretgoodhue/claude-skills
-/plugin install garret-skills@garret-skills
-```
-
-Or copy any folder from `skills/` into `~/.claude/skills/`.
-
-Some skills point to files in my own portfolio repo, so read them as examples of how I work
-and change the paths before you use them.
+These are working tools from my own setup, shared to show how I work with Claude.
+Some point to files in my portfolio repo, so treat them as examples rather than
+ready-to-install plugins. To try one, copy its folder into `~/.claude/skills/`
+and change the paths first.
 
 ## Portfolio
 
