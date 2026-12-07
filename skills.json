@@ -1,0 +1,100 @@
+{
+  "skills": [
+    {
+      "name": "job-application-page",
+      "group": "Portfolio",
+      "description": "Make a tailored, unlisted portfolio page for one job application on garretgoodhue.com (/for/<company>-<code>), with its own About and resume. Use when Garret shares a job listing (URL or pasted text) and asks for a portfolio, shortlist, or \"page for this company\", or asks which projects fit a role.",
+      "path": "skills/job-application-page/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/job-application-page",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "new-case-study",
+      "group": "Portfolio",
+      "description": "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on garretgoodhue.com, with images, in one run.",
+      "path": "skills/new-case-study/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/new-case-study",
+      "updated": "2026-12-02"
+    },
+    {
+      "name": "case-study-outline",
+      "group": "Portfolio",
+      "description": "Turn Garret's rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. Use before writing the full showcase with portfolio-showcase-writer.",
+      "path": "skills/case-study-outline/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/case-study-outline",
+      "updated": "2026-11-27"
+    },
+    {
+      "name": "portfolio-showcase-writer",
+      "group": "Portfolio",
+      "description": "Write a portfolio case study or project \"showcase\" for a UX/product design project. Use this whenever the user wants to write up a project for their portfolio, draft a case study, build a showcase page, or turn a finished project into content recruiters and hiring managers can skim quickly. Trigger even if they don't say \"case study\" - e.g. \"help me write up my emotion app for my portfolio\", \"turn this project into a showcase\", \"draft the case study for X\". Also use if they ask about hero sections, before/after comparisons, results/metrics sections, or how to structure a project page for a portfolio site.",
+      "path": "skills/portfolio-showcase-writer/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-showcase-writer",
+      "updated": "2026-11-27"
+    },
+    {
+      "name": "portfolio-media",
+      "group": "Portfolio",
+      "description": "Make screenshots, before/afters and screen videos for Garret's portfolio case studies and slides in the site's tray style. Use for any portfolio image, video, scroll recording or slide visual.",
+      "path": "skills/portfolio-media/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-media",
+      "updated": "2026-12-02"
+    },
+    {
+      "name": "interview-deck-builder",
+      "group": "Interviews",
+      "description": "Build a tailored interview presentation for a specific company. Use when Garret is preparing for an interview with a company and wants a deck of his case studies, with talking notes.",
+      "path": "skills/interview-deck-builder/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/interview-deck-builder",
+      "updated": "2026-11-27"
+    },
+    {
+      "name": "interview-practice-coach",
+      "group": "Interviews",
+      "description": "Mock interview practice for a specific role and stage (HR screen, hiring manager, portfolio review, final). Asks questions one at a time, gives STAR feedback and a model answer.",
+      "path": "skills/interview-practice-coach/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/interview-practice-coach",
+      "updated": "2026-11-26"
+    },
+    {
+      "name": "design-challenge-prep",
+      "group": "Interviews",
+      "description": "Practice for UX and product design interview challenges: whiteboard, take-home, and portfolio presentations. Runs timed prompts, gives structured feedback.",
+      "path": "skills/design-challenge-prep/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/design-challenge-prep",
+      "updated": "2026-11-26"
+    },
+    {
+      "name": "competitor-research",
+      "group": "Research and design",
+      "description": "Runs flexible competitor research on apps, products, tools and portfolios, then delivers a feature matrix, key takeaways, recommendations and an optional visual board. Use whenever Garret asks to research, compare or benchmark competitors, apps, tools or portfolios, or asks \"what else is out there\".",
+      "path": "skills/competitor-research/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/competitor-research",
+      "updated": "2026-12-06"
+    },
+    {
+      "name": "mood-board",
+      "group": "Research and design",
+      "description": "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide for AI generation.",
+      "path": "skills/mood-board/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/mood-board",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "plain-tone-writer",
+      "group": "Writing and personal",
+      "description": "Rewrites or drafts emails, messages, and workflow copy in Garret's natural voice - plain, down-to-earth, jargon-free language that's easy for anyone to understand. Use this any time Garret asks to draft, write, rewrite, or automate an email, Slack message, status update, or any outbound communication, even if he doesn't explicitly mention \"tone\" or \"style.\" Also use it to review or clean up text someone else wrote before it goes out under his name.",
+      "path": "skills/plain-tone-writer/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/plain-tone-writer",
+      "updated": "2026-11-12"
+    },
+    {
+      "name": "workout-programmer",
+      "group": "Writing and personal",
+      "description": "Plan 4-6 week training blocks for Garret's friends and clients: phase, exercises, sets, reps, effort, progression, and injury workarounds. Use whenever he wants a workout plan for someone else.",
+      "path": "skills/workout-programmer/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/workout-programmer",
+      "updated": "2026-11-27"
+    }
+  ]
+}

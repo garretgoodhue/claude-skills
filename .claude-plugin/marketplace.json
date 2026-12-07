@@ -1,0 +1,11 @@
+{
+  "name": "garret-skills",
+  "owner": { "name": "Garret Goodhue", "url": "https://garretgoodhue.com" },
+  "plugins": [
+    {
+      "name": "garret-skills",
+      "source": "./",
+      "description": "Skills for portfolio writing, case studies, interview prep, competitor research and mood boards."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Push every commit to GitHub so the repo is always current.
+# Runs in the background so committing stays fast. Log: .git/push.log
+( git push -q origin main >"$(git rev-parse --git-dir)/push.log" 2>&1 ) &

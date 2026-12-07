@@ -1,0 +1,95 @@
+---
+name: "case-study-outline"
+description: "Turn Garret's rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. Use before writing the full showcase with portfolio-showcase-writer."
+---
+
+# Case Study Outline
+
+Garret pastes messy notes for a UX/product case study. Turn them into a short, clean outline he can present from and build on. This is the planning step. The full written showcase comes later (portfolio-showcase-writer).
+
+## Voice
+
+Load `/mnt/skills/plugins/plain-tone-writer/SKILL.md` and follow it for every line. Plain words, short sentences, bullets, no em dashes, no jargon or corporate filler.
+
+## Structure
+
+Always use these sections, in this order:
+
+**0. Snapshot** (skimmable in 30 seconds)
+- Role
+- Tags (3-4 methods or skills)
+- Problem (one sentence)
+- Solution (one sentence)
+- Outcome (the strongest number or finding)
+
+**1. Context & Problem** (keep it tight)
+- The company in one line
+- Business problem, with 2-3 key numbers if there are any
+- What was broken or missing
+- Who it affected and how we know (data, tickets, interviews, reviews)
+- Hypothesis, if there is one, in plain words
+- [Show: old design] if relevant
+
+**2. My Role, Constraints & Collaboration**
+- Exact role
+- What Garret drove vs. what PM, eng or other designers owned
+- Real constraints (language, legacy systems, missing people, scope limits)
+- Pushback and how he handled it
+
+**3. Key Decisions** (2-4 only)
+For each:
+- The decision
+- Why (the data or insight behind it, one user quote max)
+- What was ruled out and why
+Fold research and process into the decision that used it. No separate research section.
+
+**4. The Solution**
+- Walk through the main flow or deliverable
+- Edge cases
+- Design system use
+- Before and after from testing, shown right where it changed things
+
+**5. Impact & Validation**
+- Numbers tied back to the original problem (pick 3-4 max)
+- What it led to: decisions, roadmap changes, handoffs, reuse
+- 2-3 user or stakeholder quotes
+- What didn't move the needle, said honestly (interview only, never on the page)
+
+**6. Reflection** (2-3 lines)
+- One real thing he'd do differently
+- One thing that surprised him
+
+## How to clean up the notes
+
+- Cut repeats. If the same notes are pasted twice, say so in one line and use one copy.
+- Fix typos and spelling, including quotes in other languages.
+- Keep his facts and numbers exactly. Never invent numbers, findings or decisions.
+- Mark anything missing or unclear in [brackets] with a short prompt, e.g. [Add one real example of pushback].
+- Trim user quotes to the 2-3 strongest.
+- Move content to the section where it fits, even if the notes had it elsewhere.
+
+## Frame it as a win
+
+Every Snapshot outcome, result and learning should say what Garret gained, proved or unlocked. Use the facts in his notes, just from the winning angle.
+- Neutral or mixed result: say what it gave the team (a safe option, a risk ruled out, a first baseline, a clear next step).
+- Comparisons: lead with what won.
+- Learnings: a rule he now uses, not a struggle.
+- No shrug words in titles: no clear, didn't, less than expected, harder than, only.
+- Never invent facts to sound better. Weak spots go to interview notes.
+
+Example: "No clear winner" becomes "Two placements that work". "Placement mattered less than expected" becomes "Wording beats placement".
+
+## What to check and flag
+
+End with a short **Things to fix before presenting** list. Look for:
+- Numbers that don't match each other (e.g. a monthly goal vs. weekly results)
+- Contradictions (e.g. "ruled out X" when X is what was done)
+- Unclear units (% vs. percentage points)
+- Impact with no outcome: a finding alone isn't impact. Impact means it changed a decision, a roadmap, a team's focus or a metric. If nothing happened yet, suggest framing what it set up (e.g. a first baseline).
+- Work done by others (like a PM's revenue data): credit them and frame it as pairing research with their data.
+- Overclaiming: research that shows a link doesn't prove cause. Suggest "points to" or "supports" instead of "caused."
+- Underselling: any title that reads like a shrug or a weakness. Suggest a rewrite that names the gain.
+
+## Output
+
+Give the outline in chat, not a file, unless he asks for one. Keep it short. No intro paragraph beyond one line.

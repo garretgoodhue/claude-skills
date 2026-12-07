@@ -1,0 +1,77 @@
+---
+name: "interview-deck-builder"
+description: "Build a tailored interview presentation for a specific company. Use when Garret is preparing for an interview with a company and wants a deck of his case studies, with talking notes."
+---
+
+# Interview Deck Builder
+
+Builds a slide deck for one interview with one company. It reuses the content from Garret's case studies and interview notes, and follows the structure of his Figma outline deck ((private Figma link)).
+
+Trigger: Garret says he is planning, preparing or presenting for an interview with a company, or asks for a deck for a role.
+
+## Step 1: Ask what you need (one short message)
+
+Ask only for what is missing:
+- Company name and the role
+- The job description, or a link
+- How long the slot is, and how much is for presenting
+- Which case studies he wants to show. If he does not know, suggest 2 that match the job description and say why.
+
+If web search is available, look up the company briefly: what they make, who their users are, any recent news. Only use facts you found. Never invent anything about the company.
+
+## Step 2: Pull the source content
+
+Use the case study pages and the interview notes for each chosen project. Do not make up results, quotes or details. Where something is missing, mark it as a visible `[gap: what is missing]` right on the slide, in the spot where the fact would go, and shade it so it stands out. Also repeat it in that slide's speaker notes. Gaps include missing numbers, dates, quotes, visuals, and anything in the sources that conflicts (for example, two different dates for the same project). Never fill a gap with a guess.
+
+## Step 3: Deck structure
+
+Follow the Figma outline. Keep it short enough for the slot (about 1 slide per 2 minutes).
+
+**Opening**
+1. Cover: name, title, company and role it is for
+2. Agenda: About me, then the case studies by name
+3. About me: who I am, where I work, a couple of interests
+4. Experience: companies, titles, dates, 2 to 3 lines each
+5. My design principles: the 4 principles, ordered so the ones that fit this company come first
+6. Why this company (optional): 2 or 3 plain points based on real research
+
+**For each case study** (2 is the default)
+1. Divider with the project name
+2. Overview: one line on the project, plus company, role, timeline, contributions
+3. Background and business problem (up to 3 points)
+4. Goals or OKRs (up to 3 stats)
+5. Discovery: how I found the problem
+6. Pain points and opportunities (up to 3 each)
+7. Solution and how we aligned
+8. Design: before, explorations, wireframes and flows, prototype (use real visuals)
+9. Testing: who, how many, what we wanted to learn, what we found
+10. Final design
+11. Problems I hit and pushback: up to 3 points in total, each with how I handled it. Take them from the case study docs or interview notes. Do not invent any.
+12. Results (max 3)
+13. Learnings (up to 3)
+
+**Closing**
+1. Other projects, in one slide, if time allows
+2. Why me: 3 short points that match the job description
+3. What colleagues say: only real quotes
+4. Thank you and contact
+
+## Rules
+
+- **Results and learnings read as wins.** Each title names what he gained, proved or unlocked, using only real facts. Neutral results say what they gave the team. No shrug words like "no clear winner" or "less than expected". Follow the "Sell the work" section in portfolio-showcase-writer.
+- **Max 3 points per slide.** Every slide gets at most 3 bullets, stats or ideas. If there is more, pick the 3 that matter most and move the rest to the speaker notes.
+- **Max 2 quotes per case study. Max 3 results per case study.** Same limits as the portfolio.
+- **Problems I hit and pushback belong on the slides.** They get their own slide in each case study (max 3 points), and the full story goes in the speaker notes. **What others owned and what did not improve stay in the speaker notes only.**
+- Put these in the speaker notes for every slide: the 2 or 3 things to say, and a likely question with a short answer.
+- Tailor, do not pad. Reorder and pick what matches the job description. Cut anything that does not help.
+- Use the visuals that exist. Where one is missing, leave a clear placeholder and say what it should show.
+- Write every line in Garret's tone: plain, simple words, short sentences, no jargon, no corporate filler, no em dashes. Load the plain-tone-writer skill first and follow it for slides and speaker notes. Read each slide back and swap any word a friend outside design would not use.
+- Match the look of the portfolio site (colors and fonts from the brand system) so the deck feels like the same person.
+
+## Step 4: Build it
+
+- Default: a Claude Slides deck, so Garret can edit it, share it, and download it as .pptx or PDF.
+- If he asks for Figma, build it in Figma Slides using the figma-use skills.
+- If he names PowerPoint, use the pptx skill.
+
+Finish with the deck link, a list of every gap by slide number (so he can fill them before the interview), and the 3 questions he is most likely to get.
