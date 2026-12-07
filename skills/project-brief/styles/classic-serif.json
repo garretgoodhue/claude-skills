@@ -1,0 +1,14 @@
+{
+  "_about": "Example of another person's style: one serif, light borders. Copy and change to make your own.",
+  "head_font": "Lora",
+  "body_font": "Lora",
+  "title_weight": 700,
+  "heading": "#1f2937",
+  "text": "#111827",
+  "muted": "#6b7280",
+  "table_header": "#eef2f7",
+  "summary_box": "#f5f7fa",
+  "table_borders": true,
+  "body_size": 11,
+  "table_size": 10
+}
