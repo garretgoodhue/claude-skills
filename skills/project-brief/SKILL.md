@@ -252,10 +252,10 @@ Fill Basics and The problem from Part 1, so he doesn't repeat himself.
 - `classic-serif`: an example of another look (Lora throughout, light borders).
 - Someone else's style: copy `styles/garret.json` to `styles/<name>.json` and change the fonts, colors, sizes and borders. Fonts must be ones Google Docs offers. If the person isn't Garret, or he asks for a different look, ask which style to use (or offer to make one) before writing.
 1. Write the brief as markdown first (the structure above), to a file. Keep the format the script expects: the status line starts with `Status:`, label/value tables start with an empty header row `| | |`, and the summary sits under `## Quick summary`.
-2. Convert it: `python3 <this skill's folder>/scripts/brief_to_html.py brief.md --style garret > brief.html` (in Claude Code the folder is `~/.claude/skills/project-brief/`). It prints the title font and weight to set in step 4.
+2. Convert it: `python3 <this skill's folder>/scripts/brief_to_html.py brief.md --style garret > brief.html` (in Claude Code the folder is `~/.claude/skills/project-brief/`).
 3. Upload with the Google Drive connector's `create_file`: `title` "<Name> Design Brief", `contentMimeType` "text/html", and the HTML as the content (a file reference if the tool offers one, otherwise `textContent`). Drive turns it into a real Google Doc.
-4. Set the title weight (Docs can't take heavy weights from HTML): one `update_doc` call with `updateTextStyle`, range `startIndex` 1 to 1 + the title's length, `weightedFontFamily` set to the font and weight the script printed (for `garret`: {"fontFamily": "Fraunces", "weight": 900}), `fields` "weightedFontFamily". Skip it if the weight is 700, which is already there.
-5. Read the doc back once (`read_doc`) and check the headings, tables and summary box came through.
+4. Finish the doc. Docs drops a few things on import: the heavy title weight, rows that shouldn't split across pages, header rows that repeat, and headings that should stay with their table. Read the doc once (`read_doc`), save the JSON it returns to a file, then run `python3 <this skill's folder>/scripts/doc_fixups.py read_doc.json --style garret > requests.json` and pass that list as `requests` in one `update_doc` call.
+5. Check it: read the doc back and confirm the headings, tables and summary box came through. If you can export a PDF, look at the pages for a table or heading left alone at the bottom of a page.
 - If Drive isn't connected, say so in one line and offer a Claude Doc or markdown file instead.
 - In claude.ai without a shell, write the HTML by hand using the values in the style file and the CSS in the script's `load_style()`.
 
