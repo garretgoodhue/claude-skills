@@ -44,6 +44,7 @@ CATALOG = [
     }},
     {"group": "Research", "part": "work", "skills": {
         "competitor-research": "Compares competitors in a feature matrix, with takeaways and recommendations.",
+        "bias-checker": "Flags leading or biased survey and interview questions and suggests neutral versions in my own voice.",
         "survey-cleaner": "Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files.",
         "survey-analyzer": "Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating.",
         "research-distiller": "Distills research into facts, insights and opportunities, with evidence for every claim.",

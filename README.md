@@ -1,6 +1,6 @@
 # Claude skills
 
-17 skills I built so Claude works the way I do as a product designer:
+18 skills I built so Claude works the way I do as a product designer:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -36,6 +36,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 | Skill | What it does |
 |---|---|
 | [competitor-research](skills/competitor-research/SKILL.md) | Compares competitors in a feature matrix, with takeaways and recommendations. |
+| [bias-checker](skills/bias-checker/SKILL.md) | Flags leading or biased survey and interview questions and suggests neutral versions in my own voice. |
 | [survey-cleaner](skills/survey-cleaner/SKILL.md) | Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files. |
 | [survey-analyzer](skills/survey-analyzer/SKILL.md) | Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating. |
 | [research-distiller](skills/research-distiller/SKILL.md) | Distills research into facts, insights and opportunities, with evidence for every claim. |
