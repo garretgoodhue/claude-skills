@@ -29,7 +29,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 
 | Skill | What it does |
 |---|---|
-| [project-brief](skills/project-brief/SKILL.md) | Writes the one-page brief every later step reads: problem, users, goals, scope, success. |
+| [project-brief](skills/project-brief/SKILL.md) | Writes a scannable design brief as a styled Google Doc: problems, users, metrics, UX activities and a timeline. |
 
 ### Research
 

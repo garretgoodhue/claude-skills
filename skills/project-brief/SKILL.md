@@ -236,11 +236,14 @@ Fill Basics and The problem from Part 1, so he doesn't repeat himself.
 
 ## Step 5: Deliver it
 
-**Google Doc (default).** Use the Google Drive connector's `create_file`:
-- Write the brief as simple HTML: `<h1>`, `<h2>`, `<p>`, `<ul><li>`, `<table>` with `<tr><td>`, `<b>`. Make the first row of each table bold. No CSS beyond basic borders and padding on table cells.
-- Call `create_file` with `title` "<Name> Design Brief", `textContent` set to the HTML, and `contentMimeType` "text/html". Drive turns it into a real Google Doc with headings, bullets and tables.
-- Read the doc back once (`read_doc`) to check the tables and headings came through.
+**Google Doc (default).** The look is fixed so every brief matches: Fraunces headings (title in Fraunces Black), Inter body, Site Black and grey only, tables with a shaded header row and no borders, and the Quick summary in a shaded box. Don't hand-write the HTML; the script does the styling.
+1. Write the brief as markdown first (the structure above), to a file. Keep the format the script expects: the status line starts with `Status:`, label/value tables start with an empty header row `| | |`, and the summary sits under `## Quick summary`.
+2. Convert it: `python3 <this skill's folder>/scripts/brief_to_html.py brief.md > brief.html` (in Claude Code: `~/.claude/skills/project-brief/scripts/`).
+3. Upload with the Google Drive connector's `create_file`: `title` "<Name> Design Brief", `contentMimeType` "text/html", and the HTML as the content (a file reference if the tool offers one, otherwise `textContent`). Drive turns it into a real Google Doc.
+4. Set the title to Fraunces Black (Docs can't take that weight from HTML): one `update_doc` call with `updateTextStyle`, range `startIndex` 1 to 1 + the title's length, `weightedFontFamily` {"fontFamily": "Fraunces", "weight": 900}, `fields` "weightedFontFamily".
+5. Read the doc back once (`read_doc`) and check the headings, tables and summary box came through.
 - If Drive isn't connected, say so in one line and offer a Claude Doc or markdown file instead.
+- In claude.ai without a shell, write the HTML by hand using the same styles as the script (copy the constants at its top).
 
 **Claude Doc.** Use the docs skill.
 

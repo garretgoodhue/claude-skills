@@ -37,7 +37,7 @@ PERSONAL_SKILLS = os.path.join(HOME, ".claude/skills/{name}")
 # one-line summary for the README. "part" keeps personal skills apart from work.
 CATALOG = [
     {"group": "Start a project", "part": "work", "skills": {
-        "project-brief": "Writes the one-page brief every later step reads: problem, users, goals, scope, success.",
+        "project-brief": "Writes a scannable design brief as a styled Google Doc: problems, users, metrics, UX activities and a timeline.",
     }},
     {"group": "Research", "part": "work", "skills": {
         "competitor-research": "Compares competitors in a feature matrix, with takeaways and recommendations.",
