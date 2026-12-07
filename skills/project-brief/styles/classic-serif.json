@@ -10,5 +10,6 @@
   "summary_box": "#f5f7fa",
   "table_borders": true,
   "body_size": 11,
-  "table_size": 10
+  "table_size": 10,
+  "row_stripe": "#f9fafb"
 }

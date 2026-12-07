@@ -6,9 +6,10 @@
   "heading": "#212121",
   "text": "#171717",
   "muted": "#525252",
-  "table_header": "#f2f2f2",
+  "table_header": "#ececec",
   "summary_box": "#f7f7f7",
   "table_borders": false,
   "body_size": 11,
-  "table_size": 10
+  "table_size": 10,
+  "row_stripe": "#f7f7f7"
 }

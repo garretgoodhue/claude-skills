@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STYLES_DIR = os.path.join(os.path.dirname(HERE), "styles")
 DEFAULT_STYLE = "garret"
 
-# Filled by load_style(). Keys: BODY, P, H1, H2, H3, STATUS, TABLE, TD, TH, BOX_TD, UL, LI
+# Filled by load_style(). Keys: BODY, P, H1, H2, H3, STATUS, TABLE, TD, TD_STRIPE, TH, LEAD, GAP, BOX_TD, UL, LI
 S = {}
 
 
@@ -35,9 +35,16 @@ def load_style(name_or_path):
     path = name_or_path if name_or_path.endswith(".json") else os.path.join(STYLES_DIR, name_or_path + ".json")
     st = json.load(open(path, encoding="utf-8"))
     body = f"font-family:'{st['body_font']}';font-size:{st['body_size']}pt;line-height:1.4;color:{st['text']};"
-    # No borders = white borders, so Docs doesn't fall back to its default black grid.
-    line = "border:1pt solid #d9d9d9;" if st.get("table_borders") else "border:1pt solid #ffffff;"
-    td = body + f"font-size:{st['table_size']}pt;line-height:1.2;" + line + "padding:2pt 8pt;vertical-align:top;"
+    lined = bool(st.get("table_borders"))
+    line = "border:1pt solid #d9d9d9;" if lined else "border:1pt solid #ffffff;"
+    cell = body + f"font-size:{st['table_size']}pt;line-height:1.25;padding:4pt 10pt;vertical-align:top;"
+
+    def td(bg="#ffffff"):
+        # Without borders, each cell's border takes its own fill, so shaded rows read as one band.
+        edge = line if lined else f"border:1pt solid {bg};"
+        return cell + edge + f"background-color:{bg};"
+
+    stripe = st.get("row_stripe", "#ffffff")
     head = f"font-family:'{st['head_font']}';font-weight:700;color:{st['heading']};"
     S.update({
         "STYLE": st,
@@ -48,8 +55,12 @@ def load_style(name_or_path):
         "H3": head + "font-size:12pt;margin:12pt 0 4pt 0;page-break-after:avoid;",
         "STATUS": f"font-family:'{st['body_font']}';font-size:9pt;color:{st['muted']};margin:0 0 12pt 0;",
         "TABLE": "border-collapse:collapse;width:100%;page-break-inside:avoid;" + line,
-        "TD": td,
-        "TH": td + f"background-color:{st['table_header']};font-weight:700;",
+        "TD": td(),
+        "TD_STRIPE": td(stripe),
+        "TH": td(st["table_header"]) + f"font-weight:700;color:{st['heading']};",
+        "LEAD": f"font-weight:700;color:{st['heading']};",
+        # Spell out the font: a span with only color and italic makes Docs drop every font in the doc.
+        "GAP": f"font-family:'{st['body_font']}';color:{st['muted']};font-style:italic;",
         "BOX_TD": body + "border:1pt solid #ffffff;" + f"background-color:{st['summary_box']};padding:10pt 14pt;",
         "UL": "margin:0 0 6pt 0;padding-left:18pt;",
         "LI": body + "margin:0 0 2pt 0;",
@@ -66,6 +77,9 @@ def inline(text):
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
     text = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"`([^`]+)`", r"\1", text)
+    # [Gaps like this?] show muted, so unknowns stand apart from facts.
+    if S:
+        text = re.sub(r"\[([^\]]+)\](?!\()", rf'<span style="{S["GAP"]}">[\1]</span>', text)
     return text
 
 
@@ -79,17 +93,25 @@ def render_table(rows):
     out = [f'<table style="{S["TABLE"]}">']
     # A header like "| | |" means a label/value table: no header row, bold labels.
     keyvalue = all(c == "" for c in cells[0])
+    data_rows = 0
     for i, row in enumerate(cells):
         if keyvalue and i == 0:
             continue
         out.append('<tr style="page-break-inside:avoid;">')
-        for j, c in enumerate(row):
-            if not keyvalue and i == 0:
+        if not keyvalue and i == 0:
+            for c in row:
                 out.append(f'<td style="{S["TH"]}">{inline(c)}</td>')
-            elif keyvalue and j == 0:
-                out.append(f'<td style="{S["TD"]}width:32%;"><b>{inline(c)}</b></td>')
-            else:
-                out.append(f'<td style="{S["TD"]}">{inline(c)}</td>')
+        else:
+            # Light stripe on every other row helps the eye follow a row across.
+            base = S["TD_STRIPE"] if data_rows % 2 else S["TD"]
+            data_rows += 1
+            for j, c in enumerate(row):
+                width = "width:32%;" if keyvalue and j == 0 else ""
+                if j == 0:
+                    # The first column names the row (label, metric, phase), so it leads.
+                    out.append(f'<td style="{base}{width}"><span style="{S["LEAD"]}">{inline(c)}</span></td>')
+                else:
+                    out.append(f'<td style="{base}">{inline(c)}</td>')
         out.append("</tr>")
     out.append("</table>")
     return "\n".join(out)
