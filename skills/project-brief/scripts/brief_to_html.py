@@ -37,20 +37,20 @@ def load_style(name_or_path):
     body = f"font-family:'{st['body_font']}';font-size:{st['body_size']}pt;line-height:1.4;color:{st['text']};"
     # No borders = white borders, so Docs doesn't fall back to its default black grid.
     line = "border:1pt solid #d9d9d9;" if st.get("table_borders") else "border:1pt solid #ffffff;"
-    td = body + f"font-size:{st['table_size']}pt;" + line + "padding:5pt 8pt;vertical-align:top;"
+    td = body + f"font-size:{st['table_size']}pt;line-height:1.2;" + line + "padding:2pt 8pt;vertical-align:top;"
     head = f"font-family:'{st['head_font']}';font-weight:700;color:{st['heading']};"
     S.update({
         "STYLE": st,
         "BODY": body,
         "P": body + "margin:0 0 6pt 0;",
         "H1": head + "font-size:26pt;margin:0 0 4pt 0;",
-        "H2": head + "font-size:15pt;margin:20pt 0 6pt 0;",
-        "H3": head + "font-size:12pt;margin:12pt 0 4pt 0;",
+        "H2": head + "font-size:15pt;margin:18pt 0 6pt 0;page-break-after:avoid;",
+        "H3": head + "font-size:12pt;margin:12pt 0 4pt 0;page-break-after:avoid;",
         "STATUS": f"font-family:'{st['body_font']}';font-size:9pt;color:{st['muted']};margin:0 0 12pt 0;",
-        "TABLE": "border-collapse:collapse;width:100%;" + line,
+        "TABLE": "border-collapse:collapse;width:100%;page-break-inside:avoid;" + line,
         "TD": td,
         "TH": td + f"background-color:{st['table_header']};font-weight:700;",
-        "BOX_TD": body + "border:1pt solid #ffffff;" + f"background-color:{st['summary_box']};padding:12pt 14pt;",
+        "BOX_TD": body + "border:1pt solid #ffffff;" + f"background-color:{st['summary_box']};padding:10pt 14pt;",
         "UL": "margin:0 0 6pt 0;padding-left:18pt;",
         "LI": body + "margin:0 0 2pt 0;",
     })
@@ -82,7 +82,7 @@ def render_table(rows):
     for i, row in enumerate(cells):
         if keyvalue and i == 0:
             continue
-        out.append("<tr>")
+        out.append('<tr style="page-break-inside:avoid;">')
         for j, c in enumerate(row):
             if not keyvalue and i == 0:
                 out.append(f'<td style="{S["TH"]}">{inline(c)}</td>')

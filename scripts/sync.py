@@ -32,6 +32,9 @@ APP_PLUGIN_GLOB = os.path.join(
 )
 PORTFOLIO_SKILLS = os.path.join(HOME, "Desktop/New Portfolio/garret-portfolio/.claude/skills/{name}")
 PERSONAL_SKILLS = os.path.join(HOME, ".claude/skills/{name}")
+# Edited copies of claude.ai skills waiting to be uploaded there. Not committed.
+# Once the claude.ai copy is newer, the pending copy is removed automatically.
+PENDING_SKILLS = os.path.join(REPO, ".pending/{name}")
 
 # The skills that belong in this repo, by group. Add a new skill here, with a
 # one-line summary for the README. "part" keeps personal skills apart from work.
@@ -86,10 +89,15 @@ def newest_source(name):
     candidates = glob.glob(APP_PLUGIN_GLOB.format(name=name))
     candidates.append(PORTFOLIO_SKILLS.format(name=name))
     candidates.append(PERSONAL_SKILLS.format(name=name))
+    candidates.append(PENDING_SKILLS.format(name=name))
     found = [c for c in candidates if os.path.isfile(os.path.join(c, "SKILL.md"))]
     if not found:
         return None
-    return max(found, key=lambda d: os.path.getmtime(os.path.join(d, "SKILL.md")))
+    best = max(found, key=lambda d: os.path.getmtime(os.path.join(d, "SKILL.md")))
+    pending = PENDING_SKILLS.format(name=name)
+    if best != pending and os.path.isdir(pending):
+        shutil.rmtree(pending)  # claude.ai has caught up
+    return best
 
 
 def redact(text):
@@ -260,6 +268,8 @@ def main():
             if not src:
                 report.append(f"  ! {name}: no source found, kept the repo copy")
                 continue
+            if "[Assumption:" not in open(os.path.join(src, "SKILL.md"), encoding="utf-8").read():
+                report.append(f"  ! {name}: has no Assumptions section (see scripts/assumptions-block.md)")
             hits = blocked_words(src)
             if hits:
                 report.append(f"  ! {name}: NOT copied, mentions {', '.join(hits)}. Remove that first.")
