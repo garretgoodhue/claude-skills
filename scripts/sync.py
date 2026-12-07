@@ -51,6 +51,7 @@ CATALOG = [
     }},
     {"group": "Design", "part": "work", "skills": {
         "mood-board": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
+        "design-variations": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
     }},
     {"group": "Present", "part": "work", "skills": {
         "preso": "Checks a research readout's structure, or builds one from findings, so every hypothesis gets an answer.",

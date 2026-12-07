@@ -71,6 +71,16 @@
       "updated": "2026-12-07"
     },
     {
+      "name": "design-variations",
+      "group": "Design",
+      "part": "work",
+      "summary": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
+      "description": "Generates 1 to 3 truly different design variations of a screen, page, component or visual, and steers away from generic AI-looking output (purple gradients, glow, card grids, fake stats, filler copy). Each variation gets its own named direction, real content, and an honest trade-off, then a pick. Use whenever Garret asks Claude to design, mock up, explore, or generate options for a UI, landing page, dashboard, app screen, component, poster or slide, in code, HTML, an artifact, Paper or Figma. Trigger on phrases like \"give me a few options\", \"design variations\", \"explore some directions\", \"mock this up\", \"design this screen\", \"make 3 versions\", \"try a different look\", or \"this looks too AI\". Use it even when he asks for one design: it then makes one, with the same anti-slop rules.",
+      "path": "skills/design-variations/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/design-variations",
+      "updated": "2026-12-07"
+    },
+    {
       "name": "preso",
       "group": "Present",
       "part": "work",

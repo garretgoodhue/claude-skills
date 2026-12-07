@@ -1,6 +1,6 @@
 # Claude skills
 
-18 skills I built so Claude works the way I do as a product designer:
+19 skills I built so Claude works the way I do as a product designer:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -46,6 +46,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 | Skill | What it does |
 |---|---|
 | [mood-board](skills/mood-board/SKILL.md) | Builds a mood board in Figma and a reusable style guide for AI-generated screens. |
+| [design-variations](skills/design-variations/SKILL.md) | Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made. |
 
 ### Present
 
