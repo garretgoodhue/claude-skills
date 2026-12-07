@@ -5,6 +5,7 @@ README and skills.json.
 Skills get edited in two places:
   - claude.ai (Cowork plugins), which the desktop app caches on this Mac
   - the portfolio project (.claude/skills/ in garret-portfolio)
+  - Claude Code personal skills (~/.claude/skills/)
 
 Run:  python3 scripts/sync.py           copy, rebuild, commit if anything changed
       python3 scripts/sync.py --dry     only show what would change
@@ -30,9 +31,13 @@ APP_PLUGIN_GLOB = os.path.join(
     HOME, "Library/Application Support/Claude/local-agent-mode-sessions/*/*/rpm/*/skills/{name}"
 )
 PORTFOLIO_SKILLS = os.path.join(HOME, "Desktop/New Portfolio/garret-portfolio/.claude/skills/{name}")
+PERSONAL_SKILLS = os.path.join(HOME, ".claude/skills/{name}")
 
 # The skills that belong in this repo, by group. Add a new skill here.
 CATALOG = {
+    "Project setup": [
+        "project-brief",
+    ],
     "Portfolio": [
         "job-application-page",
         "new-case-study",
@@ -65,6 +70,7 @@ REDACT = [
 def newest_source(name):
     candidates = glob.glob(APP_PLUGIN_GLOB.format(name=name))
     candidates.append(PORTFOLIO_SKILLS.format(name=name))
+    candidates.append(PERSONAL_SKILLS.format(name=name))
     found = [c for c in candidates if os.path.isfile(os.path.join(c, "SKILL.md"))]
     if not found:
         return None

@@ -1,6 +1,14 @@
 {
   "skills": [
     {
+      "name": "project-brief",
+      "group": "Project setup",
+      "description": "Write a one-page project brief at the start of a new app, site, feature or design project: the problem, who it's for, goals, how to measure success, scope, constraints, look and feel, competitors and open questions. The brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever Garret starts or plans something new (\"I want to build...\", \"new project\", \"app idea\", \"help me scope this\", \"outline the goals\", \"kick off\", \"where do I start\"), even if he never says \"brief\". Also use to update a brief when the scope, goals or a key decision changes.",
+      "path": "skills/project-brief/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/project-brief",
+      "updated": "2026-12-07"
+    },
+    {
       "name": "job-application-page",
       "group": "Portfolio",
       "description": "Make a tailored, unlisted portfolio page for one job application on garretgoodhue.com (/for/<company>-<code>), with its own About and resume. Use when Garret shares a job listing (URL or pasted text) and asks for a portfolio, shortlist, or \"page for this company\", or asks which projects fit a role.",
