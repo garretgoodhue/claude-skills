@@ -1,0 +1,27 @@
+{
+  "_comment": "Example glossary for one survey run in three markets. Pass the CSVs to combine_surveys.py in the same order as 'brands'. Copy this file and replace the labels with your own.",
+  "brands": [
+    { "name": "Site A", "country": "DE", "flag": "🇩🇪" },
+    { "name": "Site B", "country": "FR", "flag": "🇫🇷" },
+    { "name": "Site C", "country": "ES", "flag": "🇪🇸" }
+  ],
+  "likert_labels": [
+    "It was easy to find what I needed",
+    "I trust the information on the site",
+    "I would recommend the site to a friend"
+  ],
+  "categorical_titles": {
+    "0": "What should we improve first?"
+  },
+  "option_labels": {
+    "Bessere Suche": "Better search",
+    "Meilleure recherche": "Better search",
+    "Mejor búsqueda": "Better search",
+    "Weniger Benachrichtigungen": "Fewer notifications",
+    "Moins de notifications": "Fewer notifications",
+    "Menos notificaciones": "Fewer notifications",
+    "Ich bin mir nicht sicher": "Not sure",
+    "Je ne sais pas": "Not sure",
+    "No estoy seguro": "Not sure"
+  }
+}

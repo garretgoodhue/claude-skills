@@ -33,32 +33,47 @@ APP_PLUGIN_GLOB = os.path.join(
 PORTFOLIO_SKILLS = os.path.join(HOME, "Desktop/New Portfolio/garret-portfolio/.claude/skills/{name}")
 PERSONAL_SKILLS = os.path.join(HOME, ".claude/skills/{name}")
 
-# The skills that belong in this repo, by group. Add a new skill here.
-CATALOG = {
-    "Project setup": [
-        "project-brief",
-    ],
-    "Portfolio": [
-        "job-application-page",
-        "new-case-study",
-        "case-study-outline",
-        "portfolio-showcase-writer",
-        "portfolio-media",
-    ],
-    "Interviews": [
-        "interview-deck-builder",
-        "interview-practice-coach",
-        "design-challenge-prep",
-    ],
-    "Research and design": [
-        "competitor-research",
-        "mood-board",
-    ],
-    "Writing and personal": [
-        "plain-tone-writer",
-        "workout-programmer",
-    ],
-}
+# The skills that belong in this repo, by group. Add a new skill here, with a
+# one-line summary for the README. "part" keeps personal skills apart from work.
+CATALOG = [
+    {"group": "Start a project", "part": "work", "skills": {
+        "project-brief": "Writes the one-page brief every later step reads: problem, users, goals, scope, success.",
+    }},
+    {"group": "Research", "part": "work", "skills": {
+        "competitor-research": "Compares competitors in a feature matrix, with takeaways and recommendations.",
+        "survey-cleaner": "Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files.",
+        "survey-analyzer": "Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating.",
+        "research-distiller": "Distills research into facts, insights and opportunities, with evidence for every claim.",
+    }},
+    {"group": "Design", "part": "work", "skills": {
+        "mood-board": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
+    }},
+    {"group": "Present", "part": "work", "skills": {
+        "preso": "Checks a research readout's structure, or builds one from findings, so every hypothesis gets an answer.",
+    }},
+    {"group": "Portfolio and case studies", "part": "work", "skills": {
+        "case-study-outline": "Turns rough notes into a 7-part case study outline with the gaps flagged.",
+        "portfolio-showcase-writer": "Writes a skimmable case study that leads with results.",
+        "new-case-study": "Turns a folder of project material into a finished draft case study page.",
+        "portfolio-media": "Makes the screenshots, before/afters and videos for case studies in one consistent style.",
+        "job-application-page": "Makes a tailored, unlisted portfolio page for one job application.",
+    }},
+    {"group": "Interviews", "part": "work", "skills": {
+        "interview-deck-builder": "Builds an interview deck from my case studies, with speaker notes.",
+        "interview-practice-coach": "Runs mock interviews one question at a time, with STAR feedback.",
+        "design-challenge-prep": "Practice for whiteboard, take-home and portfolio presentation challenges.",
+    }},
+    {"group": "Writing", "part": "work", "skills": {
+        "plain-tone-writer": "Keeps everything Claude writes for me plain, direct and jargon-free.",
+    }},
+    {"group": "Training", "part": "personal", "skills": {
+        "workout-programmer": "Plans 4 to 6 week training blocks for friends and clients, with injury workarounds.",
+    }},
+]
+
+# Words that mean a skill still holds a past employer's material. A skill that
+# contains one is not copied, so it can't go public by accident.
+BLOCKLIST = re.compile(r"\b(pepper\.com|mydealz|dealabs|chollometro|promodescuentos|hotukdeals|drago)\b", re.I)
 
 # Things that must never be public. (pattern, replacement)
 REDACT = [
@@ -88,9 +103,9 @@ def copy_skill(src, dest, dry):
     changed = []
     wanted = set()
     for root, dirs, files in os.walk(src):
-        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d != "__pycache__"]
         for f in files:
-            if f.startswith("."):
+            if f.startswith(".") or f.endswith(".pyc"):
                 continue
             rel = os.path.relpath(os.path.join(root, f), src)
             wanted.add(rel)
@@ -122,6 +137,16 @@ def copy_skill(src, dest, dry):
     return changed
 
 
+def blocked_words(src):
+    hits = set()
+    for root, _, files in os.walk(src):
+        for f in files:
+            if f.endswith((".md", ".json", ".py", ".txt", ".yaml", ".yml")):
+                text = open(os.path.join(root, f), encoding="utf-8", errors="ignore").read()
+                hits.update(m.lower() for m in BLOCKLIST.findall(text))
+    return sorted(hits)
+
+
 def frontmatter(path):
     text = open(path, encoding="utf-8").read()
     m = re.match(r"---\n(.*?)\n---", text, re.S)
@@ -147,15 +172,17 @@ def last_changed(name):
 
 def build_index():
     entries = []
-    for group, names in CATALOG.items():
-        for name in names:
+    for entry in CATALOG:
+        for name, summary in entry["skills"].items():
             path = os.path.join(SKILLS_DIR, name, "SKILL.md")
             if not os.path.exists(path):
                 continue
             fm = frontmatter(path)
             entries.append({
                 "name": name,
-                "group": group,
+                "group": entry["group"],
+                "part": entry["part"],
+                "summary": summary,
                 "description": fm.get("description", ""),
                 "path": f"skills/{name}/SKILL.md",
                 "url": f"https://github.com/garretgoodhue/claude-skills/tree/main/skills/{name}",
@@ -165,27 +192,61 @@ def build_index():
         json.dump({"skills": entries}, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
 
+    work = [e for e in entries if e["part"] == "work"]
+    personal = [e for e in entries if e["part"] == "personal"]
     lines = [
-        "# Claude skills by Garret Goodhue",
+        "# Claude skills",
         "",
-        "Skills I built for Claude to help with my design work, portfolio and job search.",
-        "Each one is a `SKILL.md` file with plain instructions Claude follows.",
+        f"{len(entries)} skills I built so Claude works the way I do as a product designer:",
+        "from the first brief, through research and design, to the case study and the interview.",
+        "Each one is a `SKILL.md` file of plain instructions, some with small scripts.",
         "",
-        "These are working tools from my own setup, shared to show how I work with Claude.",
-        "Some point to files in my portfolio repo, so treat them as examples rather than",
-        "ready-to-install plugins. To try one, copy its folder into `~/.claude/skills/`",
-        "and change the paths first.",
+        "## How they fit together",
+        "",
+        "```",
+        "Start      project-brief",
+        "               │",
+        "Research   competitor-research     survey-cleaner → survey-analyzer",
+        "               │                          └──────→ research-distiller",
+        "Design     mood-board                                     │",
+        "               │                                          ▼",
+        "Build      Claude Code reads the brief            Present   preso",
+        "               │",
+        "Portfolio  case-study-outline → portfolio-showcase-writer → new-case-study",
+        "                                                          + portfolio-media",
+        "Job hunt   job-application-page · interview-deck-builder · interview-practice-coach",
+        "```",
+        "",
+        "Every skill writes in my plain voice through `plain-tone-writer`, and none of them",
+        "makes up numbers, quotes or results. Gaps get flagged instead.",
+        "",
+        "## Work",
         "",
     ]
-    for group, names in CATALOG.items():
-        rows = [e for e in entries if e["group"] == group]
-        if not rows:
-            continue
-        lines += [f"## {group}", "", "| Skill | What it does |", "|---|---|"]
+
+    def table(rows):
+        out = ["| Skill | What it does |", "|---|---|"]
         for e in rows:
-            desc = e["description"].replace("|", "\\|")
-            lines.append(f"| [{e['name']}](skills/{e['name']}/SKILL.md) | {desc} |")
-        lines.append("")
+            out.append(f"| [{e['name']}](skills/{e['name']}/SKILL.md) | {e['summary']} |")
+        return out + [""]
+
+    for entry in [c for c in CATALOG if c["part"] == "work"]:
+        rows = [e for e in work if e["group"] == entry["group"]]
+        if rows:
+            lines += [f"### {entry['group']}", ""] + table(rows)
+    if personal:
+        lines += ["## Personal", "", "Skills for life outside work.", ""] + table(personal)
+    lines += [
+        "## Using them",
+        "",
+        "These are working tools from my own setup, shared to show how I work with Claude.",
+        "Some point to files in my portfolio repo, so treat them as examples.",
+        "To try one, copy its folder into `~/.claude/skills/` and change the paths first.",
+        "",
+        "Several research skills started from tools I used at work. I rewrote them as",
+        "general versions, with no company data, product details or participant answers.",
+        "",
+    ]
     with open(os.path.join(REPO, "README.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
 
@@ -193,11 +254,15 @@ def build_index():
 def main():
     dry = "--dry" in sys.argv
     report = []
-    for names in CATALOG.values():
-        for name in names:
+    for entry in CATALOG:
+        for name in entry["skills"]:
             src = newest_source(name)
             if not src:
                 report.append(f"  ! {name}: no source found, kept the repo copy")
+                continue
+            hits = blocked_words(src)
+            if hits:
+                report.append(f"  ! {name}: NOT copied, mentions {', '.join(hits)}. Remove that first.")
                 continue
             changed = copy_skill(src, os.path.join(SKILLS_DIR, name), dry)
             if changed:
