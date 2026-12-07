@@ -12,7 +12,7 @@ and change the paths first.
 
 | Skill | What it does |
 |---|---|
-| [project-brief](skills/project-brief/SKILL.md) | Write a one-page project brief at the start of a new app, site, feature or design project: the problem, who it's for, goals, how to measure success, scope, constraints, look and feel, competitors and open questions. The brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever Garret starts or plans something new ("I want to build...", "new project", "app idea", "help me scope this", "outline the goals", "kick off", "where do I start"), even if he never says "brief". Also use to update a brief when the scope, goals or a key decision changes. |
+| [project-brief](skills/project-brief/SKILL.md) | Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever Garret starts or plans something new ("I want to build...", "new project", "new initiative", "app idea", "design brief", "help me scope this", "outline the goals", "plan the UX work", "kick off"), even if he never says "brief". Also use to update a brief when scope, timeline, goals or a key decision changes. |
 
 ## Portfolio
 
