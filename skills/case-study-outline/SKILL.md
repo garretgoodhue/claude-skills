@@ -23,7 +23,7 @@ Work only from what the user gave you, what's in the files, and what you actuall
 - **case-study-outline (this one):** the plan. Turns rough notes into the 7-part outline the other skills read from. Start here.
 - **portfolio-showcase-writer:** the teaser. A skimmable write-up that gets recruiters and hiring managers to ask for an interview.
 - **new-portfolio-page:** the page. Builds the case study page on the site, ready to build and publish.
-- **case-study-presentation:** the deep dive. One case study as slides for the interview, tailored to the job.
+- **case-study-presentation:** the full story. One case study as slides for the interview, tailored to the job.
 - **interview-deck-builder:** the whole interview deck. About me, experience, 1 to 3 case studies, why me. It uses case-study-presentation for each case study in it.
 
 ## Voice

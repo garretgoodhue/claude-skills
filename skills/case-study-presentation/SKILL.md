@@ -1,11 +1,11 @@
 ---
 name: "case-study-presentation"
-description: "Turn one of the user's case studies into a deep-dive presentation for an interview, tailored to the job description, in Figma Slides by default. Adapts an existing presentation if they have one, or builds a new one fast if not. Use when they want to present a case study in an interview, walk a panel through a project, or tailor a case study deck to a role."
+description: "Turn one of the user's case studies into a presentation that tells the full story in an interview, tailored to the job description, in Figma Slides by default. Adapts an existing presentation if they have one, or builds a new one fast if not. Use when they want to present a case study in an interview, walk a panel through a project, or tailor a case study deck to a role."
 ---
 
 # Case Study Presentation
 
-Takes one case study and turns it into slides the user can walk an interviewer through, tailored to the job. This is the deep dive: the details, decisions and trade-offs behind the project, the part of the interview where the interviewers want to know how the user really works.
+Takes one case study and turns it into slides the user can walk an interviewer through, tailored to the job. This is the full story: the details, decisions and trade-offs behind the project, the part of the interview where the interviewers want to know how the user really works.
 
 The goal is speed: a presentation that fits the job, ready to rehearse, in one run.
 
@@ -25,7 +25,7 @@ Work only from what the user gave you, what's in the files, and what you actuall
 - **case-study-outline:** the plan. Turns rough notes into the 7-part outline the other skills read from. Start here.
 - **portfolio-showcase-writer:** the teaser. A skimmable write-up that gets recruiters and hiring managers to ask for an interview.
 - **new-portfolio-page:** the page. Builds the case study page on the site, ready to build and publish.
-- **case-study-presentation (this one):** the deep dive. One case study as slides for the interview, tailored to the job.
+- **case-study-presentation (this one):** the full story. One case study as slides for the interview, tailored to the job.
 - **interview-deck-builder:** the whole interview deck. About me, experience, 1 to 3 case studies, why me. It uses this skill for each case study in it.
 
 Use this skill when the interview asks for one project walkthrough, when they want a single case study ready for a role, or when they already have a deck and only need one case study added or refreshed. If they need the full presentation with About me and Why me, use interview-deck-builder.
@@ -46,7 +46,7 @@ If web search is available, look up the company briefly: what they make and who 
 Find these in the user's files or project (ask them to attach or paste them if you can't):
 - The outline (from case-study-outline). If it's missing, build the outline first by following case-study-outline, without stopping for review.
 - The case study page or write-up, and its images.
-- Any interview notes. This is where the deep-dive material lives: problems hit, pushback, who owned what, what didn't improve.
+- Any interview notes. This is where the detailed material lives: problems hit, pushback, who owned what, what didn't improve.
 
 Then pull the 4 to 6 things the job asks for most from the listing, as `R1`, `R2`… Every slide choice below serves these.
 
@@ -71,7 +71,7 @@ About 1 slide per 1 to 2 minutes. Cut slides to fit the time, never cram.
 4. **Goals:** up to 3, with real numbers if there are any.
 5. **Discovery:** how the problem was found (research, data, who they talked to).
 6. **Pain points and opportunities:** up to 3 each.
-7. **Key decisions:** 2 to 4 slides, one per decision. Each shows the choice, why (data or insight), and what was ruled out. This is the heart of the deep dive.
+7. **Key decisions:** 2 to 4 slides, one per decision. Each shows the choice, why (data or insight), and what was ruled out. This is the heart of the full story.
 8. **Design:** before, explorations, flows, prototype. Real visuals only.
 9. **Testing:** who, how many, what we wanted to learn, what we found.
 10. **Final design.**

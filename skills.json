@@ -93,7 +93,7 @@
     {
       "name": "case-study-outline",
       "group": "Portfolio and case studies",
-      "summary": "The plan: turns rough notes into a 7-part case study outline that the other portfolio skills build on.",
+      "summary": "Start here. Turns rough notes into a 7-part outline that the showcase and the case study both build on.",
       "description": "Turn rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. It is the shared plan the other portfolio skills build on: portfolio-showcase-writer, new-portfolio-page and case-study-presentation. Use first, whenever the user starts writing up or presenting a project.",
       "path": "skills/case-study-outline/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/case-study-outline",
@@ -101,8 +101,8 @@
     },
     {
       "name": "portfolio-showcase-writer",
-      "group": "Portfolio and case studies",
-      "summary": "The teaser: a skimmable case study that leads with results, written to land the interview.",
+      "group": "The showcase: get the interview",
+      "summary": "Writes the teaser: a short, skimmable write-up that leads with results.",
       "description": "Write the portfolio teaser for a UX/product design project: a skimmable showcase whose job is to land the interview. Use this whenever the user wants to write up a project for their portfolio, draft a case study, build a showcase page, or turn a finished project into content recruiters and hiring managers can skim quickly. Trigger even if they don't say \"case study\" - e.g. \"help me write up my emotion app for my portfolio\", \"turn this project into a showcase\", \"draft the case study for X\". Also use if they ask about hero sections, before/after comparisons, results/metrics sections, or how to structure a project page for a portfolio site.",
       "path": "skills/portfolio-showcase-writer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-showcase-writer",
@@ -110,17 +110,17 @@
     },
     {
       "name": "new-portfolio-page",
-      "group": "Portfolio and case studies",
-      "summary": "Turns a folder of project material into a finished draft case study page on your site, ready to build and publish.",
+      "group": "The showcase: get the interview",
+      "summary": "Turns a folder of project material into a finished draft page on your site, ready to build and publish.",
       "description": "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on the user's portfolio site, with images, ready to build and publish, in one run. Use when the user hands over material for a new case study and wants a draft page, not just an outline.",
       "path": "skills/new-portfolio-page/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/new-portfolio-page",
-      "updated": null
+      "updated": "%cs"
     },
     {
       "name": "portfolio-media",
-      "group": "Portfolio and case studies",
-      "summary": "Makes the screenshots, before/afters and videos for case studies in one consistent style.",
+      "group": "The showcase: get the interview",
+      "summary": "Makes the screenshots, before/afters and videos for your pages and slides in one consistent style.",
       "description": "Make screenshots, before/afters, thumbnails and screen videos for portfolio case studies and slides in one consistent style: real screens sitting in a flat colored tray. Use for any portfolio image, video, scroll recording or slide visual.",
       "path": "skills/portfolio-media/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-media",
@@ -128,7 +128,7 @@
     },
     {
       "name": "job-application-page",
-      "group": "Portfolio and case studies",
+      "group": "The showcase: get the interview",
       "summary": "Ranks your projects against a job listing and makes a tailored, unlisted page for that application.",
       "description": "Pick the best projects for one job application and make a tailored, unlisted portfolio page for it, with a \"why it fits\" line for each project. Use when the user shares a job listing (URL or pasted text) and asks for a portfolio, shortlist, or \"page for this company\", or asks which projects fit a role.",
       "path": "skills/job-application-page/SKILL.md",
@@ -137,17 +137,17 @@
     },
     {
       "name": "case-study-presentation",
-      "group": "Interviews",
-      "summary": "The deep dive: one case study as interview slides in Figma, tailored to the job description.",
-      "description": "Turn one of the user's case studies into a deep-dive presentation for an interview, tailored to the job description, in Figma Slides by default. Adapts an existing presentation if they have one, or builds a new one fast if not. Use when they want to present a case study in an interview, walk a panel through a project, or tailor a case study deck to a role.",
+      "group": "The case study: walk them through it in the interview",
+      "summary": "Turns one case study into interview slides in Figma, with the details and decisions, tailored to the job. Works from your existing deck if you have one.",
+      "description": "Turn one of the user's case studies into a presentation that tells the full story in an interview, tailored to the job description, in Figma Slides by default. Adapts an existing presentation if they have one, or builds a new one fast if not. Use when they want to present a case study in an interview, walk a panel through a project, or tailor a case study deck to a role.",
       "path": "skills/case-study-presentation/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/case-study-presentation",
-      "updated": null
+      "updated": "%cs"
     },
     {
       "name": "interview-deck-builder",
-      "group": "Interviews",
-      "summary": "Builds the whole interview deck (about me, case studies, why me), with speaker notes.",
+      "group": "The case study: walk them through it in the interview",
+      "summary": "Builds the whole interview deck: about you, your experience, 1 to 3 case studies and why you, with speaker notes.",
       "description": "Build the whole interview presentation for a specific company: about me, experience, 1 to 3 case studies and why me, with talking notes. Use when the user is preparing for an interview and needs the full deck. For a single case study walkthrough, use case-study-presentation.",
       "path": "skills/interview-deck-builder/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/interview-deck-builder",
@@ -155,7 +155,7 @@
     },
     {
       "name": "interview-practice-coach",
-      "group": "Interviews",
+      "group": "Interview practice",
       "summary": "Runs mock interviews one question at a time, with STAR feedback.",
       "description": "Mock interview practice for a specific role and stage (HR screen, hiring manager, portfolio review, final). Asks questions one at a time, gives STAR feedback and a model answer.",
       "path": "skills/interview-practice-coach/SKILL.md",
@@ -164,7 +164,7 @@
     },
     {
       "name": "design-challenge-prep",
-      "group": "Interviews",
+      "group": "Interview practice",
       "summary": "Practice for whiteboard, take-home and portfolio presentation challenges.",
       "description": "Practice for UX and product design interview challenges: whiteboard, take-home, and portfolio presentations. Runs timed prompts, gives structured feedback.",
       "path": "skills/design-challenge-prep/SKILL.md",

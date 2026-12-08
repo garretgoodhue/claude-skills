@@ -60,20 +60,39 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 
 ### Portfolio and case studies
 
+A portfolio project does two different jobs, so these skills are split in two.
+
+- **The showcase is the teaser.** It's what a recruiter or hiring manager skims on your site.
+  It shows the problem, the result and a few strong visuals, so they want to talk to you. Short is the point.
+- **The case study is the full story.** It's what you walk through in the interview: how you found
+  the problem, the decisions you made and why, what you ruled out, what went wrong and what you learned.
+
+Both start from the same outline, so they tell the same story.
+
 | Skill | What it does |
 |---|---|
-| [case-study-outline](skills/case-study-outline/SKILL.md) | The plan: turns rough notes into a 7-part case study outline that the other portfolio skills build on. |
-| [portfolio-showcase-writer](skills/portfolio-showcase-writer/SKILL.md) | The teaser: a skimmable case study that leads with results, written to land the interview. |
-| [new-portfolio-page](skills/new-portfolio-page/SKILL.md) | Turns a folder of project material into a finished draft case study page on your site, ready to build and publish. |
-| [portfolio-media](skills/portfolio-media/SKILL.md) | Makes the screenshots, before/afters and videos for case studies in one consistent style. |
+| [case-study-outline](skills/case-study-outline/SKILL.md) | Start here. Turns rough notes into a 7-part outline that the showcase and the case study both build on. |
+
+#### The showcase: get the interview
+
+| Skill | What it does |
+|---|---|
+| [portfolio-showcase-writer](skills/portfolio-showcase-writer/SKILL.md) | Writes the teaser: a short, skimmable write-up that leads with results. |
+| [new-portfolio-page](skills/new-portfolio-page/SKILL.md) | Turns a folder of project material into a finished draft page on your site, ready to build and publish. |
+| [portfolio-media](skills/portfolio-media/SKILL.md) | Makes the screenshots, before/afters and videos for your pages and slides in one consistent style. |
 | [job-application-page](skills/job-application-page/SKILL.md) | Ranks your projects against a job listing and makes a tailored, unlisted page for that application. |
 
-### Interviews
+#### The case study: walk them through it in the interview
 
 | Skill | What it does |
 |---|---|
-| [case-study-presentation](skills/case-study-presentation/SKILL.md) | The deep dive: one case study as interview slides in Figma, tailored to the job description. |
-| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds the whole interview deck (about me, case studies, why me), with speaker notes. |
+| [case-study-presentation](skills/case-study-presentation/SKILL.md) | Turns one case study into interview slides in Figma, with the details and decisions, tailored to the job. Works from your existing deck if you have one. |
+| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds the whole interview deck: about you, your experience, 1 to 3 case studies and why you, with speaker notes. |
+
+### Interview practice
+
+| Skill | What it does |
+|---|---|
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
 
