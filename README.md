@@ -1,8 +1,11 @@
-# Claude skills
+# Claude skills for product designers
 
-21 skills I built so Claude works the way I do as a product designer:
+21 skills that help Claude work the way a product designer does:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
+
+These are general versions of the skills I use every day. My own copies have my voice,
+my site and my files built in. These ones are written for anyone.
 
 ## How they fit together
 
@@ -11,7 +14,7 @@ Start      project-brief
                │
 Research   competitor-research     survey-cleaner → survey-analyzer
                │                          └──────→ research-distiller
-Design     mood-board                                     │
+Design     mood-board → prototype-builder                 │
                │                                          ▼
 Build      Claude Code reads the brief            Present   preso
                │
@@ -20,10 +23,10 @@ Portfolio  case-study-outline → portfolio-showcase-writer → new-case-study
 Job hunt   job-application-page · interview-deck-builder · interview-practice-coach
 ```
 
-Every skill writes in my plain voice (through a private `plain-tone-writer` skill), and none of them
-makes up numbers, quotes or results. Gaps get flagged instead.
+None of them makes up numbers, quotes or results. Gaps get flagged instead.
+Start with `voice-finder` if you want everything Claude writes to sound like you.
 
-## Work
+## The skills
 
 ### Start a project
 
@@ -36,7 +39,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 | Skill | What it does |
 |---|---|
 | [competitor-research](skills/competitor-research/SKILL.md) | Compares competitors in a feature matrix, with takeaways and recommendations. |
-| [bias-checker](skills/bias-checker/SKILL.md) | Flags leading or biased survey and interview questions and suggests neutral versions in my own voice. |
+| [bias-checker](skills/bias-checker/SKILL.md) | Flags leading or biased survey and interview questions and suggests neutral versions. |
 | [survey-cleaner](skills/survey-cleaner/SKILL.md) | Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files. |
 | [survey-analyzer](skills/survey-analyzer/SKILL.md) | Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating. |
 | [research-distiller](skills/research-distiller/SKILL.md) | Distills research into facts, insights and opportunities, with evidence for every claim. |
@@ -47,7 +50,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 |---|---|
 | [mood-board](skills/mood-board/SKILL.md) | Builds a mood board in Figma and a reusable style guide for AI-generated screens. |
 | [design-variations](skills/design-variations/SKILL.md) | Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made. |
-| [prototype-builder](skills/prototype-builder/SKILL.md) | Builds a clickable prototype of a flow for the devices I pick, at low, mid or high fidelity, in HTML, Figma or Paper. |
+| [prototype-builder](skills/prototype-builder/SKILL.md) | Builds a clickable prototype of a flow for the devices you pick, at low, mid or high fidelity, in HTML, Figma or Paper. |
 
 ### Present
 
@@ -61,15 +64,15 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 |---|---|
 | [case-study-outline](skills/case-study-outline/SKILL.md) | Turns rough notes into a 7-part case study outline with the gaps flagged. |
 | [portfolio-showcase-writer](skills/portfolio-showcase-writer/SKILL.md) | Writes a skimmable case study that leads with results. |
-| [new-case-study](skills/new-case-study/SKILL.md) | Turns a folder of project material into a finished draft case study page. |
+| [new-case-study](skills/new-case-study/SKILL.md) | Turns a folder of project material into a finished draft case study page on your site. |
 | [portfolio-media](skills/portfolio-media/SKILL.md) | Makes the screenshots, before/afters and videos for case studies in one consistent style. |
-| [job-application-page](skills/job-application-page/SKILL.md) | Makes a tailored, unlisted portfolio page for one job application. |
+| [job-application-page](skills/job-application-page/SKILL.md) | Ranks your projects against a job listing and makes a tailored, unlisted page for that application. |
 
 ### Interviews
 
 | Skill | What it does |
 |---|---|
-| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds an interview deck from my case studies, with speaker notes. |
+| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds an interview deck from your case studies, with speaker notes. |
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
 
@@ -83,11 +86,9 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 
 | Skill | What it does |
 |---|---|
-| [skill-reviewer](skills/skill-reviewer/SKILL.md) | Checks my skills for gaps, broken links and weak triggers, and explains how they chain together. |
+| [skill-reviewer](skills/skill-reviewer/SKILL.md) | Checks your skills for gaps, broken links and weak triggers, and explains how they chain together. |
 
-## Personal
-
-Skills for life outside work.
+### Training
 
 | Skill | What it does |
 |---|---|
@@ -95,9 +96,8 @@ Skills for life outside work.
 
 ## Using them
 
-These are working tools from my own setup, shared to show how I work with Claude.
-Some point to files in my portfolio repo, so treat them as examples.
-To try one, copy its folder into `~/.claude/skills/` and change the paths first.
+Copy a skill's folder into `~/.claude/skills/` (Claude Code) or upload it as a skill in the Claude app.
+Skills that work on a portfolio site look at how your site is built first, so they fit your setup.
 
-Several research skills started from tools I used at work. I rewrote them as
-general versions, with no company data, product details or participant answers.
+Several research skills started from tools I used at work. They are general versions,
+with no company data, product details or participant answers.

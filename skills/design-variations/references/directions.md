@@ -40,7 +40,7 @@ Some starting points:
 - **Receipts and tickets:** narrow column, monospace, dashed sections.
 - **Architectural drawings:** thin lines, labels, a precise grid.
 
-Name the reference in the direction so Garret knows where the choices came from.
+Name the reference in the direction so the user knows where the choices came from.
 
 ## When the brand is fixed
 

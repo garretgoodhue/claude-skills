@@ -5,44 +5,44 @@ description: "Make a mood board for an app or product (competitors, imagery, col
 
 # Mood board
 
-Goal: help Garret pick a look for an app fast. Output is one Figma artboard he can tweak, plus a short style guide file that later AI work can follow.
+Goal: help the user pick a look for an app fast. Output is one Figma artboard they can tweak, plus a short style guide file that later AI work can follow.
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## When to use it
 
 - **Starting a new app or brand:** the problem and user are clear, but the look isn't yet.
-- **Picking a style direction:** he wants a few looks side by side to choose from.
+- **Picking a style direction:** they want a few looks side by side to choose from.
 - **Standing apart:** the design needs to look different from competitors and from the generic AI-made look.
 - **Before prototyping:** set colors, type and components first, so the prototype-builder skill has a look to follow.
 
-Not for when the style is already set and he's building screens. Use the existing style guide there.
+Not for when the style is already set and they're building screens. Use the existing style guide there.
 
 Keep all talk short and plain. No jargon.
 
 ## 1. Get a quick brief
 
-Ask only what is missing, in one message. Offer smart defaults so he can just say "go".
+Ask only what is missing, in one message. Offer smart defaults so they can just say "go".
 
 - **What is it?** App name and one line on what it does.
 - **Who is it for?** One line.
 - **3 to 5 feel words.** e.g. bold, calm, playful, sporty.
-- **Avoid words.** Looks he does not want.
-- **Competitors or apps he likes.** Names or links. If none, find 4 to 6 yourself.
+- **Avoid words.** Looks they do not want.
+- **Competitors or apps they like.** Names or links. If none, find 4 to 6 yourself.
 - **Platform.** Phone, web, or both.
 - **Starting point.** Any existing app, artifact, screenshot or Figma link to pull from.
 - **How many directions.** Default: 2 directions side by side, so there is something to compare.
 
-If he gives an existing app or artifact, read it first and pull its current colors, fonts and shapes. Use those as direction A ("where you are now").
+If they give an existing app or artifact, read it first and pull its current colors, fonts and shapes. Use those as direction A ("where you are now").
 
 ## 2. Gather references
 
@@ -64,7 +64,7 @@ For each direction, pick:
 
 ## 4. Build the artboard in Figma
 
-Always ask before making a new Figma file. If he gives a file link, add a new page to it instead.
+Always ask before making a new Figma file. If they give a file link, add a new page to it instead.
 
 Load the `figma-use` skill before any `use_figma` call. Then `create_session`, and build one frame per direction, laid out left to right. Each frame has these sections in order:
 
@@ -94,12 +94,12 @@ Also save a `tokens.json` with the colors, fonts, sizes, radius and spacing, so 
 
 ## 6. Update loop
 
-When Garret says he tweaked the board:
+When the user says they tweaked the board:
 
 - Read the Figma file back (`get_variable_defs`, `get_screenshot`, `get_metadata`).
 - Update `style-guide.md` and `tokens.json` to match. Bump the date and note what changed in one line at the bottom.
-- If he picks a direction, mark it as chosen and move the others to an "Other ideas" section.
+- If they pick a direction, mark it as chosen and move the others to an "Other ideas" section.
 
 ## 7. Wrap up
 
-Reply with: the Figma link, the style guide file, and one line asking which direction he likes or what to change. Once a direction is chosen, offer to build first screens with the prototype-builder skill. Nothing more.
+Reply with: the Figma link, the style guide file, and one line asking which direction they like or what to change. Once a direction is chosen, offer to build first screens with the prototype-builder skill. Nothing more.

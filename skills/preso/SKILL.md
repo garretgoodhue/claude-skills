@@ -1,6 +1,6 @@
 ---
 name: preso
-description: "Check and build the structure of a research or design readout: Context, Overview, Detailed Findings, Results, Next Steps. Audit mode finds missing sections, misplaced content, thin parts and hypotheses that never get an answer. Build mode turns raw findings (like a research-distiller report) into paste-ready slides. Use whenever Garret shares a deck, outline, research readout or design review and wants structural feedback, or pastes findings and wants a deck, even if he just says \"review my deck\", \"does this flow\", \"is anything missing\", \"tighten this design review\" or \"turn this into slides\". For interview decks about his own case studies, use interview-deck-builder instead."
+description: "Check and build the structure of a research or design readout: Context, Overview, Detailed Findings, Results, Next Steps. Audit mode finds missing sections, misplaced content, thin parts and hypotheses that never get an answer. Build mode turns raw findings (like a research-distiller report) into paste-ready slides. Use whenever the user shares a deck, outline, research readout or design review and wants structural feedback, or pastes findings and wants a deck, even if they just say \"review my deck\", \"does this flow\", \"is anything missing\", \"tighten this design review\" or \"turn this into slides\". For interview decks about their own case studies, use interview-deck-builder instead."
 ---
 
 # Preso
@@ -9,24 +9,24 @@ A good readout tells a closed story: what we believed and why, how we checked, w
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## Pick the mode
 
-- **Build:** he pastes raw findings (a research-distiller report, notes, data summaries) and wants slides.
-- **Audit:** he shares an existing outline or deck and wants feedback.
+- **Build:** they paste raw findings (a research-distiller report, notes, data summaries) and wants slides.
+- **Audit:** they share an existing outline or deck and wants feedback.
 - Unclear: ask in one line, or audit first and offer to build after.
 
 ## Voice
 
-Plain words, short sentences, no jargon, no em dashes (plain-tone-writer). Slide text is short: a title that states the point, then at most 3 bullets.
+Plain words, short sentences, no jargon, no em dashes. Slide text is short: a title that states the point, then at most 3 bullets.
 
 ## The framework
 
@@ -139,4 +139,4 @@ Typical length: 1 title slide, 1 summary slide, 2 to 4 context slides, 1 overvie
 
 ### Handing it over
 
-Default to the slide text in chat or a markdown file. If he wants a real deck, offer a Claude Slides deck, or Figma Slides with the figma-use skills, or PowerPoint with the pptx skill.
+Default to the slide text in chat or a markdown file. If they want a real deck, offer a Claude Slides deck, or Figma Slides with the figma-use skills, or PowerPoint with the pptx skill.

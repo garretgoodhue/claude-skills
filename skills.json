@@ -3,212 +3,191 @@
     {
       "name": "project-brief",
       "group": "Start a project",
-      "part": "work",
       "summary": "Writes a scannable design brief as a styled Google Doc: problems, users, metrics, UX activities and a timeline.",
-      "description": "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever Garret starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if he never says \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes.",
+      "description": "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever the user starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if they never say \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes.",
       "path": "skills/project-brief/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/project-brief",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "competitor-research",
       "group": "Research",
-      "part": "work",
       "summary": "Compares competitors in a feature matrix, with takeaways and recommendations.",
-      "description": "Runs flexible competitor research on apps, products, tools and portfolios, then delivers a feature matrix, key takeaways, recommendations and an optional visual board. Use whenever Garret asks to research, compare or benchmark competitors, apps, tools or portfolios, or asks \"what else is out there\".",
+      "description": "Runs flexible competitor research on apps, products, tools and portfolios, then delivers a feature matrix, key takeaways, recommendations and an optional visual board. Use whenever the user asks to research, compare or benchmark competitors, apps, tools or portfolios, or asks \"what else is out there\".",
       "path": "skills/competitor-research/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/competitor-research",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "bias-checker",
       "group": "Research",
-      "part": "work",
-      "summary": "Flags leading or biased survey and interview questions and suggests neutral versions in my own voice.",
-      "description": "Reviews surveys, interview guides and screeners for biased, leading or confusing questions, flags each problem with the type of bias and why it matters, and suggests a more neutral version that still sounds like Garret (or whoever wrote it), not like a textbook. Also checks answer options, scales and question order. Use whenever Garret shares research questions to check before they go out, or says things like \"check this survey for bias\", \"is this question leading\", \"review my interview guide\", \"make these questions neutral\", \"sanity check my screener\" or \"will this survey give me honest answers\". Use it before survey-cleaner, survey-analyzer and research-distiller: those work with answers, this one fixes the questions.",
+      "summary": "Flags leading or biased survey and interview questions and suggests neutral versions.",
+      "description": "Reviews surveys, interview guides and screeners for biased, leading or confusing questions, flags each problem with the type of bias and why it matters, and suggests a more neutral version that still sounds like the user (or whoever wrote it), not like a textbook. Also checks answer options, scales and question order. Use whenever the user shares research questions to check before they go out, or says things like \"check this survey for bias\", \"is this question leading\", \"review my interview guide\", \"make these questions neutral\", \"sanity check my screener\" or \"will this survey give me honest answers\". Use it before survey-cleaner, survey-analyzer and research-distiller: those work with answers, this one fixes the questions.",
       "path": "skills/bias-checker/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/bias-checker",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "survey-cleaner",
       "group": "Research",
-      "part": "work",
       "summary": "Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files.",
-      "description": "Clean raw survey exports into one tidy, English, AI-ready file set: one row per person, readable headers, junk and personal details removed, non-English answers translated, plus a question codebook and all open answers grouped for theming. Works with Google Forms, Useberry, Typeform, SurveyMonkey, Microsoft Forms or any CSV/XLSX, and stacks several files of the same survey (markets, languages, waves) into one. Use whenever Garret has messy survey data to tidy, merge, translate or prepare before analysis, or says things like \"clean this survey\", \"merge these exports\", \"get this ready for AI\" or \"translate the answers\". This is the prep step before survey-analyzer (numbers) and research-distiller (findings); it does not analyze.",
+      "description": "Clean raw survey exports into one tidy, English, AI-ready file set: one row per person, readable headers, junk and personal details removed, non-English answers translated, plus a question codebook and all open answers grouped for theming. Works with Google Forms, Useberry, Typeform, SurveyMonkey, Microsoft Forms or any CSV/XLSX, and stacks several files of the same survey (markets, languages, waves) into one. Use whenever the user has messy survey data to tidy, merge, translate or prepare before analysis, or says things like \"clean this survey\", \"merge these exports\", \"get this ready for AI\" or \"translate the answers\". This is the prep step before survey-analyzer (numbers) and research-distiller (findings); it does not analyze.",
       "path": "skills/survey-cleaner/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/survey-cleaner",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "survey-analyzer",
       "group": "Research",
-      "part": "work",
       "summary": "Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating.",
       "description": "'Tabulate and export raw quantitative survey data (CSV exports from Google Forms, SurveyMonkey, Qualtrics, etc.). For one survey it produces a combined CSV, a Lovable-ready survey_data.json, and optionally a five-tab Google Sheet. For several files (waves or markets, possibly different languages) it combines them into one multi-tab Excel workbook with brand flags and English labels via a glossary. Computes response counts and percentages per answer, means and standard deviations for 1–5 Likert questions (numeric or text scales), cross-country/cross-brand comparisons, and a confidence rating from sample size and validity. Use whenever a user wants to summarize or tabulate survey results, get per-question counts or means, a \"cross-country\", \"by region\", or multi-wave breakdown, combine or translate survey files, push results to Google Sheets, or format data for a Lovable/React dashboard, even if they say \"analyze this survey\". Purely quantitative; no significance tests, narrative, charts, or qualitative coding.'",
       "path": "skills/survey-analyzer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/survey-analyzer",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "research-distiller",
       "group": "Research",
-      "part": "work",
       "summary": "Distills research into facts, insights and opportunities, with evidence for every claim.",
-      "description": "Distill raw UX research into clear, traceable findings using Atomic Research: Facts, then Insights, then Opportunities. Works on surveys, interviews, usability tests, tree tests and card sorts, from CSV, PDF, TXT, docs and screenshots, in English, German, French, Polish, Dutch and Spanish. Use whenever Garret shares research data or asks to analyze, synthesize, distill, code, theme or report on user research, build research nuggets, compare markets or countries, or translate responses for a research repository like Dovetail, even if he never says \"Atomic Research\". Runs after survey-cleaner and survey-analyzer when those were used, and feeds preso.",
+      "description": "Distill raw UX research into clear, traceable findings using Atomic Research: Facts, then Insights, then Opportunities. Works on surveys, interviews, usability tests, tree tests and card sorts, from CSV, PDF, TXT, docs and screenshots, in English, German, French, Polish, Dutch and Spanish. Use whenever the user shares research data or asks to analyze, synthesize, distill, code, theme or report on user research, build research nuggets, compare markets or countries, or translate responses for a research repository like Dovetail, even if they never say \"Atomic Research\". Runs after survey-cleaner and survey-analyzer when those were used, and feeds preso.",
       "path": "skills/research-distiller/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/research-distiller",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "mood-board",
       "group": "Design",
-      "part": "work",
       "summary": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
       "description": "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide. Use when starting a new app or brand and picking a look, style or visual direction, before prototyping, or to stand apart from competitors and generic AI looks.",
       "path": "skills/mood-board/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/mood-board",
-      "updated": "2026-12-08"
+      "updated": "%cs"
     },
     {
       "name": "design-variations",
       "group": "Design",
-      "part": "work",
       "summary": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
-      "description": "Generates 1 to 3 truly different design variations of a screen, page, component or visual, and steers away from generic AI-looking output (purple gradients, glow, card grids, fake stats, filler copy). Each variation gets its own named direction, real content, and an honest trade-off, then a pick. Use whenever Garret asks Claude to design, mock up, explore, or generate options for a UI, landing page, dashboard, app screen, component, poster or slide, in code, HTML, an artifact, Paper or Figma. Trigger on phrases like \"give me a few options\", \"design variations\", \"explore some directions\", \"mock this up\", \"design this screen\", \"make 3 versions\", \"try a different look\", or \"this looks too AI\". Use it even when he asks for one design: it then makes one, with the same anti-slop rules.",
+      "description": "Generates 1 to 3 truly different design variations of a screen, page, component or visual, and steers away from generic AI-looking output (purple gradients, glow, card grids, fake stats, filler copy). Each variation gets its own named direction, real content, and an honest trade-off, then a pick. Use whenever the user asks Claude to design, mock up, explore, or generate options for a UI, landing page, dashboard, app screen, component, poster or slide, in code, HTML, an artifact, Paper or Figma. Trigger on phrases like \"give me a few options\", \"design variations\", \"explore some directions\", \"mock this up\", \"design this screen\", \"make 3 versions\", \"try a different look\", or \"this looks too AI\". Use it even when they ask for one design: it then makes one, with the same anti-slop rules.",
       "path": "skills/design-variations/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/design-variations",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "prototype-builder",
       "group": "Design",
-      "part": "work",
-      "summary": "Builds a clickable prototype of a flow for the devices I pick, at low, mid or high fidelity, in HTML, Figma or Paper.",
-      "description": "Build a clickable prototype of a user flow for chosen devices at low, mid or high fidelity, in HTML, Figma or Paper. Use whenever Garret wants a prototype, clickable flow, wireframes or screens to test.",
+      "summary": "Builds a clickable prototype of a flow for the devices you pick, at low, mid or high fidelity, in HTML, Figma or Paper.",
+      "description": "Build a clickable prototype of a user flow for chosen devices at low, mid or high fidelity, in HTML, Figma or Paper. Use whenever the user wants a prototype, clickable flow, wireframes or screens to test.",
       "path": "skills/prototype-builder/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/prototype-builder",
-      "updated": "2026-12-08"
+      "updated": "%cs"
     },
     {
       "name": "preso",
       "group": "Present",
-      "part": "work",
       "summary": "Checks a research readout's structure, or builds one from findings, so every hypothesis gets an answer.",
-      "description": "Check and build the structure of a research or design readout: Context, Overview, Detailed Findings, Results, Next Steps. Audit mode finds missing sections, misplaced content, thin parts and hypotheses that never get an answer. Build mode turns raw findings (like a research-distiller report) into paste-ready slides. Use whenever Garret shares a deck, outline, research readout or design review and wants structural feedback, or pastes findings and wants a deck, even if he just says \"review my deck\", \"does this flow\", \"is anything missing\", \"tighten this design review\" or \"turn this into slides\". For interview decks about his own case studies, use interview-deck-builder instead.",
+      "description": "Check and build the structure of a research or design readout: Context, Overview, Detailed Findings, Results, Next Steps. Audit mode finds missing sections, misplaced content, thin parts and hypotheses that never get an answer. Build mode turns raw findings (like a research-distiller report) into paste-ready slides. Use whenever the user shares a deck, outline, research readout or design review and wants structural feedback, or pastes findings and wants a deck, even if they just say \"review my deck\", \"does this flow\", \"is anything missing\", \"tighten this design review\" or \"turn this into slides\". For interview decks about their own case studies, use interview-deck-builder instead.",
       "path": "skills/preso/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/preso",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "case-study-outline",
       "group": "Portfolio and case studies",
-      "part": "work",
       "summary": "Turns rough notes into a 7-part case study outline with the gaps flagged.",
-      "description": "Turn Garret's rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. Use before writing the full showcase with portfolio-showcase-writer.",
+      "description": "Turn the user's rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. Use before writing the full showcase with portfolio-showcase-writer.",
       "path": "skills/case-study-outline/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/case-study-outline",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "portfolio-showcase-writer",
       "group": "Portfolio and case studies",
-      "part": "work",
       "summary": "Writes a skimmable case study that leads with results.",
       "description": "Write a portfolio case study or project \"showcase\" for a UX/product design project. Use this whenever the user wants to write up a project for their portfolio, draft a case study, build a showcase page, or turn a finished project into content recruiters and hiring managers can skim quickly. Trigger even if they don't say \"case study\" - e.g. \"help me write up my emotion app for my portfolio\", \"turn this project into a showcase\", \"draft the case study for X\". Also use if they ask about hero sections, before/after comparisons, results/metrics sections, or how to structure a project page for a portfolio site.",
       "path": "skills/portfolio-showcase-writer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-showcase-writer",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "new-case-study",
       "group": "Portfolio and case studies",
-      "part": "work",
-      "summary": "Turns a folder of project material into a finished draft case study page.",
-      "description": "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on garretgoodhue.com, with images, in one run.",
+      "summary": "Turns a folder of project material into a finished draft case study page on your site.",
+      "description": "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on the user's portfolio site, with images, in one run. Use when the user hands over material for a new case study and wants a draft page, not just an outline.",
       "path": "skills/new-case-study/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/new-case-study",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "portfolio-media",
       "group": "Portfolio and case studies",
-      "part": "work",
       "summary": "Makes the screenshots, before/afters and videos for case studies in one consistent style.",
-      "description": "Make screenshots, before/afters and screen videos for Garret's portfolio case studies and slides in the site's tray style. Use for any portfolio image, video, scroll recording or slide visual.",
+      "description": "Make screenshots, before/afters, thumbnails and screen videos for portfolio case studies and slides in one consistent style: real screens sitting in a flat colored tray. Use for any portfolio image, video, scroll recording or slide visual.",
       "path": "skills/portfolio-media/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/portfolio-media",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "job-application-page",
       "group": "Portfolio and case studies",
-      "part": "work",
-      "summary": "Makes a tailored, unlisted portfolio page for one job application.",
-      "description": "Make a tailored, unlisted portfolio page for one job application on garretgoodhue.com (/for/<company>-<code>), with its own About and resume. Use when Garret shares a job listing (URL or pasted text) and asks for a portfolio, shortlist, or \"page for this company\", or asks which projects fit a role.",
+      "summary": "Ranks your projects against a job listing and makes a tailored, unlisted page for that application.",
+      "description": "Pick the best projects for one job application and make a tailored, unlisted portfolio page for it, with a \"why it fits\" line for each project. Use when the user shares a job listing (URL or pasted text) and asks for a portfolio, shortlist, or \"page for this company\", or asks which projects fit a role.",
       "path": "skills/job-application-page/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/job-application-page",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "interview-deck-builder",
       "group": "Interviews",
-      "part": "work",
-      "summary": "Builds an interview deck from my case studies, with speaker notes.",
-      "description": "Build a tailored interview presentation for a specific company. Use when Garret is preparing for an interview with a company and wants a deck of his case studies, with talking notes.",
+      "summary": "Builds an interview deck from your case studies, with speaker notes.",
+      "description": "Build a tailored interview presentation for a specific company. Use when the user is preparing for an interview with a company and wants a deck of their case studies, with talking notes.",
       "path": "skills/interview-deck-builder/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/interview-deck-builder",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "interview-practice-coach",
       "group": "Interviews",
-      "part": "work",
       "summary": "Runs mock interviews one question at a time, with STAR feedback.",
       "description": "Mock interview practice for a specific role and stage (HR screen, hiring manager, portfolio review, final). Asks questions one at a time, gives STAR feedback and a model answer.",
       "path": "skills/interview-practice-coach/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/interview-practice-coach",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "design-challenge-prep",
       "group": "Interviews",
-      "part": "work",
       "summary": "Practice for whiteboard, take-home and portfolio presentation challenges.",
       "description": "Practice for UX and product design interview challenges: whiteboard, take-home, and portfolio presentations. Runs timed prompts, gives structured feedback.",
       "path": "skills/design-challenge-prep/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/design-challenge-prep",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     },
     {
       "name": "voice-finder",
       "group": "Writing",
-      "part": "work",
       "summary": "Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you.",
       "description": "Helps anyone define their own writing voice for AI. Collects 3 to 5 real samples of their writing (emails, Slack or Teams messages) and a few short answers, pulls out their patterns (openers, closers, sentence length, how they ask for things, words they use and avoid), checks the result with them, then writes a personal tone skill they can install so Claude drafts in their voice. Use whenever someone says things like \"make Claude write like me\", \"find my voice\", \"define my tone\", \"my AI emails don't sound like me\", \"build a writing style skill for me\", \"capture how I write\" or \"make a tone of voice guide from my emails\".",
       "path": "skills/voice-finder/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/voice-finder",
-      "updated": "2026-12-08"
+      "updated": "%cs"
     },
     {
       "name": "skill-reviewer",
       "group": "Skills",
-      "part": "work",
-      "summary": "Checks my skills for gaps, broken links and weak triggers, and explains how they chain together.",
-      "description": "Review Garret's own skills for gaps, broken links and weak triggers, check them against skill best practices, and explain when and how to use each one and how they chain together. Then offer ready-to-save fixes. Use whenever he asks to review, audit, check, tidy or health-check his skills, asks which skill to use for something, how his skills fit together, what skills he's missing, or why a skill didn't kick in, even if he only names one skill.",
+      "summary": "Checks your skills for gaps, broken links and weak triggers, and explains how they chain together.",
+      "description": "Review the user's own skills for gaps, broken links and weak triggers, check them against skill best practices, and explain when and how to use each one and how they chain together. Then offer ready-to-save fixes. Use whenever they ask to review, audit, check, tidy or health-check their skills, asks which skill to use for something, how their skills fit together, what skills they're missing, or why a skill didn't kick in, even if they only name one skill.",
       "path": "skills/skill-reviewer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/skill-reviewer",
-      "updated": "2026-12-08"
+      "updated": "%cs"
     },
     {
       "name": "workout-programmer",
       "group": "Training",
-      "part": "personal",
       "summary": "Plans 4 to 6 week training blocks for friends and clients, with injury workarounds.",
-      "description": "Plan 4-6 week training blocks for Garret's friends and clients: phase, exercises, sets, reps, effort, progression, and injury workarounds. Use whenever he wants a workout plan for someone else.",
+      "description": "Plan 4-6 week training blocks for the user's friends and clients: phase, exercises, sets, reps, effort, progression, and injury workarounds. Use whenever they want a workout plan for someone else.",
       "path": "skills/workout-programmer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/workout-programmer",
-      "updated": "2026-12-07"
+      "updated": "%cs"
     }
   ]
 }

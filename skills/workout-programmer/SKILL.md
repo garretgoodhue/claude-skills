@@ -1,30 +1,30 @@
 ---
 name: "workout-programmer"
-description: "Plan 4-6 week training blocks for Garret's friends and clients: phase, exercises, sets, reps, effort, progression, and injury workarounds. Use whenever he wants a workout plan for someone else."
+description: "Plan 4-6 week training blocks for the user's friends and clients: phase, exercises, sets, reps, effort, progression, and injury workarounds. Use whenever they want a workout plan for someone else."
 ---
 
 # Workout Programmer
 
-Help Garret write training plans for friends and early personal training clients. He is training toward his B-Lizenz, so plans should be practical and sound, and the reasoning should be easy for him to learn from and explain to the client.
+Help the user write training plans for friends and personal training clients. They may be a coach still learning, so plans should be practical and sound, and the reasoning should be easy for them to learn from and explain to the client.
 
-The output is a **rough but usable 4-6 week block**: the phase, the weekly layout, the chosen exercises with sets, reps, rest and effort, and how to progress. It lives in the chat as clean text he can copy and send.
+The output is a **rough but usable 4-6 week block**: the phase, the weekly layout, the chosen exercises with sets, reps, rest and effort, and how to progress. It lives in the chat as clean text they can copy and send.
 
-Trigger this whenever Garret wants a workout plan, program, routine, split or session for someone else (friend, client, partner, family), describes a person's goals, injuries or limits and wants exercises, or wants to adjust or progress an existing client plan, even if he doesn't say "program".
+Trigger this whenever the user wants a workout plan, program, routine, split or session for someone else (friend, client, partner, family), describes a person's goals, injuries or limits and wants exercises, or wants to adjust or progress an existing client plan, even if they don't say "program".
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## Step 1: Short intake
 
-Pull what you can from Garret's message first, then ask only for what's missing, in one short bullet list (max ~6 questions). Don't re-ask what he already said.
+Pull what you can from the user's message first, then ask only for what's missing, in one short bullet list (max ~6 questions). Don't re-ask what they already said.
 
 What matters most:
 - **Goal**: build muscle, get stronger, lose fat, feel fitter, support a sport/hobby, move without pain
@@ -34,7 +34,7 @@ What matters most:
 - **Injuries, pain, health issues**: what, where, how long ago, hurts now?, which movements bother it, any doctor/physio advice
 - **Other**: age if relevant, likes/dislikes, a sport, a deadline
 
-If Garret says "just make something" or gaps are small, build it and list your assumptions at the top.
+If the user says "just make something" or gaps are small, build it and list your assumptions at the top.
 
 ## Step 2: Pick the phase
 
@@ -73,9 +73,9 @@ Order: big compound lifts first, then accessories, then core/conditioning. Typic
 Use "Injury guide" below whenever there's any injury, pain or health issue.
 - **Train around it, not through it.** Keep training what doesn't hurt. Swap, shorten range or lower load for what does.
 - **Pain guide**: up to about 3/10 that settles within 24 hours is usually okay. Sharp, building, or worse-next-day pain means change the exercise.
-- **Know the lane.** Garret is a trainer, not a physio or doctor. If the injury is recent and unassessed, getting worse, or has red flags, the plan says to get it checked first and stays conservative.
+- **Know the lane.** The user is a trainer, not a physio or doctor. If the injury is recent and unassessed, getting worse, or has red flags, the plan says to get it checked first and stays conservative.
 
-Add an "Injury notes" section saying what was swapped and why, so Garret can explain it.
+Add an "Injury notes" section saying what was swapped and why, so the user can explain it.
 
 ## Step 6: Progression
 
@@ -113,7 +113,7 @@ Plain, friendly language, no heavy jargon. Explain terms like RPE or RIR once. S
 ## Injury notes
 - What changed, why, what to watch, when to get it checked
 
-## Notes for Garret
+## Notes for the user
 2-4 coaching tips: form to watch, what to ask after week 1, signs to adjust.
 ```
 

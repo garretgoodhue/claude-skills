@@ -1,6 +1,6 @@
 ---
 name: survey-cleaner
-description: "Clean raw survey exports into one tidy, English, AI-ready file set: one row per person, readable headers, junk and personal details removed, non-English answers translated, plus a question codebook and all open answers grouped for theming. Works with Google Forms, Useberry, Typeform, SurveyMonkey, Microsoft Forms or any CSV/XLSX, and stacks several files of the same survey (markets, languages, waves) into one. Use whenever Garret has messy survey data to tidy, merge, translate or prepare before analysis, or says things like \"clean this survey\", \"merge these exports\", \"get this ready for AI\" or \"translate the answers\". This is the prep step before survey-analyzer (numbers) and research-distiller (findings); it does not analyze."
+description: "Clean raw survey exports into one tidy, English, AI-ready file set: one row per person, readable headers, junk and personal details removed, non-English answers translated, plus a question codebook and all open answers grouped for theming. Works with Google Forms, Useberry, Typeform, SurveyMonkey, Microsoft Forms or any CSV/XLSX, and stacks several files of the same survey (markets, languages, waves) into one. Use whenever the user has messy survey data to tidy, merge, translate or prepare before analysis, or says things like \"clean this survey\", \"merge these exports\", \"get this ready for AI\" or \"translate the answers\". This is the prep step before survey-analyzer (numbers) and research-distiller (findings); it does not analyze."
 ---
 
 # Survey cleaner
@@ -11,14 +11,14 @@ It only prepares data. No stats, no themes, no findings. Doing less, cleanly and
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## What you get
 
@@ -68,7 +68,7 @@ python scripts/prepare.py "path/to/exports/*.csv" --outdir path/to/clean \
 
 Globs are sorted alphabetically, and the inspect step prints the order. Check it matches the labels, then check the "rows per source" line after this step. A swapped label is the easiest way to ruin a stacked file.
 
-Other options: `--participant-key <column>`, `--delimiter ";"`, `--merge-mode union|join`, and `--keep-pii` to keep emails, names and phone numbers (only if Garret asks; they're removed by default so the files are safe to give to AI).
+Other options: `--participant-key <column>`, `--delimiter ";"`, `--merge-mode union|join`, and `--keep-pii` to keep emails, names and phone numbers (only if the user asks; they're removed by default so the files are safe to give to AI).
 
 ### 3. Translate (you do this, or skip it)
 
@@ -106,7 +106,7 @@ Give a 3 to 4 line summary: how many participants and questions, what was droppe
 - Numbers, means and charts: survey-analyzer on `master_clean.csv`.
 - Themes and findings: research-distiller with `codebook.md` and `open_answers.md`.
 
-Don't start analysing unless he asks. That's a separate job.
+Don't start analysing unless they ask. That's a separate job.
 
 ## When the data fights back
 

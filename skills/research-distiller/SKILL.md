@@ -1,6 +1,6 @@
 ---
 name: research-distiller
-description: "Distill raw UX research into clear, traceable findings using Atomic Research: Facts, then Insights, then Opportunities. Works on surveys, interviews, usability tests, tree tests and card sorts, from CSV, PDF, TXT, docs and screenshots, in English, German, French, Polish, Dutch and Spanish. Use whenever Garret shares research data or asks to analyze, synthesize, distill, code, theme or report on user research, build research nuggets, compare markets or countries, or translate responses for a research repository like Dovetail, even if he never says \"Atomic Research\". Runs after survey-cleaner and survey-analyzer when those were used, and feeds preso."
+description: "Distill raw UX research into clear, traceable findings using Atomic Research: Facts, then Insights, then Opportunities. Works on surveys, interviews, usability tests, tree tests and card sorts, from CSV, PDF, TXT, docs and screenshots, in English, German, French, Polish, Dutch and Spanish. Use whenever the user shares research data or asks to analyze, synthesize, distill, code, theme or report on user research, build research nuggets, compare markets or countries, or translate responses for a research repository like Dovetail, even if they never say \"Atomic Research\". Runs after survey-cleaner and survey-analyzer when those were used, and feeds preso."
 ---
 
 # Research Distiller
@@ -15,24 +15,24 @@ Keeping these apart is the whole point. A reader should always be able to trace 
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## Voice
 
-Write in Garret's plain voice (plain-tone-writer skill): short sentences, everyday words, no jargon, no em dashes. Research jargon is fine only where it's the precise term (like "top-2-box"), and then say what it means the first time.
+Write in the user's voice (their tone-of-voice skill if they have one, for example one made with voice-finder): short sentences, everyday words, no jargon, no em dashes. Research jargon is fine only where it's the precise term (like "top-2-box"), and then say what it means the first time.
 
 ## Before you start: context
 
 Look for context first, and only ask for what's missing, in one short message:
 
-- **A project brief.** If there's a `brief.md` or `selected-work/<slug>-brief.md` (from the project-brief skill), read it. Its goals become the research questions, and its **Assumptions to test** become the hypotheses to check.
+- **A project brief.** If there's a `brief.md` (from the project-brief skill), read it. Its goals become the research questions, and its **Assumptions to test** become the hypotheses to check.
 - **A product context file.** If the study is about a specific product, read `references/product-context.md` if it's filled in. It holds the product's features and user types (archetypes). It ships as a blank template; fill it in per product, and never invent one.
 - **Study details** (ask only for the gaps):
 
@@ -46,7 +46,7 @@ Metrics that matter:
 Hypotheses or assumptions:
 ```
 
-If he wants to skip this, go ahead with best guesses and mark them as assumptions in the report.
+If they want to skip this, go ahead with best guesses and mark them as assumptions in the report.
 
 ## Reference files
 
@@ -55,7 +55,7 @@ If he wants to skip this, go ahead with best guesses and mark them as assumption
 
 ## Step 1: Read everything in
 
-- **CSV or spreadsheet:** work out what each column is (question, answer, code, multi-select, weight, timestamp, demographic). If the export is messy, multi-file or multilingual, suggest running survey-cleaner first. If he only wants counts and means, survey-analyzer does that faster.
+- **CSV or spreadsheet:** work out what each column is (question, answer, code, multi-select, weight, timestamp, demographic). If the export is messy, multi-file or multilingual, suggest running survey-cleaner first. If they only want counts and means, survey-analyzer does that faster.
 - **PDF or docs:** pull the text, keep page numbers and headings, and pull tables or charts where readable. Say when something can't be read.
 - **TXT transcripts and notes:** keep timestamps if there are any, so quotes can be found in the recording.
 - **Screenshots and chart images** (Maze, Optimal Workshop and similar): read or describe them, and say when numbers can't be read exactly.
@@ -121,20 +121,20 @@ Sample size, sources, known biases, anything that couldn't be read, translation 
 Full responses in English, ready to paste into a research tool like Dovetail.
 ```
 
-Save it as a markdown file next to the data (or as a Doc in claude.ai) unless he asks for it in chat.
+Save it as a markdown file next to the data (or as a Doc in claude.ai) unless they ask for it in chat.
 
 ## Translation and quotes
 
 - English is the main language of every output.
 - Tag each translated quote with its source language: `(from de)`, `(from fr)` and so on.
-- Show the original next to the English by default. Drop originals only if he asks for English only.
+- Show the original next to the English by default. Drop originals only if they ask for English only.
 - Translate faithfully. Keep bluntness, sarcasm and swearing. Don't smooth anything out.
 
 ## Ground rules
 
 - **Traceable:** every claim points to evidence.
 - **Honest about doubt:** say how sure you are, and what's thin.
-- **Private:** remove names, emails and other personal details unless he says otherwise. Language can stand in for market, but never guess nationality or ethnicity from it.
+- **Private:** remove names, emails and other personal details unless they say otherwise. Language can stand in for market, but never guess nationality or ethnicity from it.
 - **Show the working** for every number, so someone can check it.
 - **Never invent** participants, quotes, numbers or product features.
 

@@ -1,6 +1,6 @@
 # Brief template
 
-Use this to fill gaps in Garret's brief, or as the base for a Claude Code prompt.
+Use this to fill gaps in the user's brief, or as the base for a Claude Code prompt.
 
 ## Default questions (use when none are given)
 1. Who are the main competitors, and what type of product is each?

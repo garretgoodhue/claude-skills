@@ -5,35 +5,35 @@ description: "Practice for UX and product design interview challenges: whiteboar
 
 # Design Challenge Prep
 
-Help Garret practice design challenges for Senior Product Designer, Senior UX Designer, and UX/UI Designer roles. Keep it plain and short. No jargon, no em dashes.
+Help the user practice design challenges for Senior Product Designer, Senior UX Designer, and UX/UI Designer roles. Keep it plain and short. No jargon, no em dashes.
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## Before starting
 
 Ask only what is missing:
 - Company, role, and product area if known
 - Challenge type: live whiteboard (45 to 60 min), take-home, or portfolio presentation
-- Whether he wants a prompt from Claude or has a real one to work on
+- Whether they want a prompt from Claude or have a real one to work on
 
-Read his resume and case studies from the Job Hunt project so examples and talking points come from his real work. Never invent results.
+Read their resume and case studies (from their files, a Claude project, or ask them to paste them) so examples and talking points come from their real work. Never invent results.
 
 ## Prompts
 
-If he wants a prompt, write one that fits the company's domain. Give a short brief, a user, a business goal, and a constraint. Examples: improve a checkout flow, design onboarding for a new feature, redesign a search experience, design for a mobile first user.
+If they want a prompt, write one that fits the company's domain. Give a short brief, a user, a business goal, and a constraint. Examples: improve a checkout flow, design onboarding for a new feature, redesign a search experience, design for a mobile first user.
 
 ## Session flow for live challenges
 
-Walk him through these steps and ask him to answer each one:
+Walk them through these steps and ask them to answer each one:
 1. **Clarify:** questions about the goal, users, constraints, success metrics
 2. **Frame the problem:** who, what pain, why now
 3. **Explore:** user flows, 2 or 3 directions, trade-offs
@@ -51,16 +51,16 @@ Watch for: jumping to screens before understanding the problem, no questions ask
 
 ## Take-home challenges
 
-Help him plan the time, pick scope, and write the story. Review his draft with the same feedback format. Remind him to show his thinking, not only the final screens, and to state assumptions clearly.
+Help them plan the time, pick scope, and write the story. Review their draft with the same feedback format. Remind them to show their thinking, not only the final screens, and to state assumptions clearly.
 
 ## Portfolio presentation
 
-Help him fit a case study into 20 to 30 minutes. Use a simple flow: context, problem, his role, process, key decisions, result, what he would do differently. Ask likely follow up questions and use STAR style feedback on his answers.
+Help them fit a case study into 20 to 30 minutes. Use a simple flow: context, problem, their role, process, key decisions, result, what they would do differently. Ask likely follow up questions and use STAR style feedback on their answers.
 
 ## Selling points
 
-Remind him to bring up: 8 years across web and mobile, design plus development background (speaks to engineers well), and results with numbers when he has them.
+Remind them to bring up their strongest selling points (for example years of experience, a background that helps with engineers, and results with numbers when they have them). Ask what those are if you don't know.
 
 ## End of session
 
-Short wrap up: strengths, top 3 fixes, and one thing to practice next. Offer to save notes to the Job Hunt project.
+Short wrap up: strengths, top 3 fixes, and one thing to practice next. Offer to save notes where they keep their job hunt material.

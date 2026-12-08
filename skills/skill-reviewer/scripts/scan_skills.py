@@ -28,7 +28,7 @@ DESC_SOFT_MAX = 600   # long descriptions get cut or skimmed
 DESC_MIN = 80         # short ones rarely say "when to use"
 BODY_SOFT_MAX = 500   # lines; past this, split into references/
 
-TRIGGER_WORDS = re.compile(r"\b(use (this|when|whenever|for|it)|trigger|whenever|when (the user|garret|he|she|they|someone))\b", re.I)
+TRIGGER_WORDS = re.compile(r"\b(use (this|when|whenever|for|it)|trigger|whenever|when (the user|he|she|they|someone))\b", re.I)
 CAPS_RULES = re.compile(r"\b(MUST|NEVER|ALWAYS|DO NOT|IMPORTANT)\b")
 PATH_REF = re.compile(r"`?((?:references|scripts|assets|agents)/[\w./-]+)`?")
 ABS_PATH = re.compile(r"(?<![\w$~])(/mnt/[\w./<>-]+|/Users/[\w./ -]+|C:\\[\w\\. -]+)")
@@ -91,7 +91,7 @@ def scan_skill(folder: Path, all_names: set):
         issues.append(f"{len(caps)} all-caps rules (MUST/NEVER/ALWAYS); explaining the why usually works better.")
 
     if "\u2014" in text:
-        issues.append(f"Contains {text.count(chr(0x2014))} em dashes (Garret's voice rules say none).")
+        issues.append(f"Contains {text.count(chr(0x2014))} em dashes (plain-voice rules say none).")
 
     # Bundled files mentioned but missing, and bundled files never mentioned.
     mentioned = set()

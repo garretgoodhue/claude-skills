@@ -7,14 +7,14 @@ description: Write a portfolio case study or project "showcase" for a UX/product
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## What a showcase needs to do
 
@@ -91,12 +91,12 @@ These apply to the doc, the page copy and any MDX built from it.
 
 ## Sell the work: every result and learning reads as a win
 
-The page is a pitch. A recruiter reads the bold titles alone, so each one has to say what Garret gained, proved or unlocked. Never a title that reads like a shrug or a fail.
+The page is a pitch. A recruiter reads the bold titles alone, so each one has to say what the user gained, proved or unlocked. Never a title that reads like a shrug or a fail.
 
 - **Name the gain in the title.** What did it prove, unlock, de-risk, save or decide? "Two placements that work." not "No clear winner."
 - **Neutral or mixed result? Find what it gave the team.** Freedom to choose, a safe option, a risk ruled out, a first baseline, a clear next step.
 - **Comparisons lead with the winner.** Say what won and why, not that something lost.
-- **Learnings are rules he now uses, not struggles.** "Wording beats placement." not "Placement mattered less than expected." "Good questions are the real craft." not "Surveys are harder than they look."
+- **Learnings are rules they now use, not struggles.** "Wording beats placement." not "Placement mattered less than expected." "Good questions are the real craft." not "Surveys are harder than they look."
 - **Avoid shrug words in titles:** no clear, didn't, not much, less than expected, harder than, struggled, only, just, failed.
 - **Quotes:** one quote can show the problem. If there is a second, it should show the outcome or a user who got it.
 
@@ -133,7 +133,7 @@ If the source doc has these sections, move them across as they are. Do not rewri
 
 ## Step 3: Match the voice
 
-Load `/mnt/skills/plugins/plain-tone-writer/SKILL.md` and write every line of copy the way it describes: plain, down-to-earth, no jargon, no em dashes, short sentences, bullets over paragraphs. That skill is the single source of truth for Garret's voice - if it changes later, this showcase should follow it rather than keeping a separate copy of the same rules.
+Write every line of copy plain (and follow the user's tone-of-voice skill if they have one, for example one made with voice-finder): plain, down-to-earth, no jargon, no em dashes, short sentences, bullets over paragraphs. That skill is the single source of truth for the user's voice - if it changes later, this showcase should follow it rather than keeping a separate copy of the same rules.
 
 One place to bend it: the Hero hook and the Results table can run leaner than a normal sentence (a stat standing alone, a punchy one-liner) since a showcase gets scanned, not read line by line. Never pad a real number out just to make it sound more "written."
 
@@ -143,13 +143,13 @@ Write the finished case study as one markdown file per project, named after the 
 
 ## Step 5: Image placeholders on the actual site
 
-When the case study goes into the site (`site/src/content/work/<project>/index.mdx`), every visual slot becomes a visible placeholder on the page, so Garret can see where each image goes before he has it.
+When the case study goes onto the site, every visual slot becomes a visible placeholder on the page, so the user can see where each image goes before they have it.
 
-- **Every `[VISUAL: ...]` brief becomes a `<Todo>` box** in the same spot in the MDX. Write it as one plain line: what the image is and what it should show. Example: `<Todo>Image: old homepage, mostly announcements, nothing to act on.</Todo>`
+- **Every `[VISUAL: ...]` brief becomes a `<Todo>` box** in the same spot on the page (or the site's own placeholder component). Write it as one plain line: what the image is and what it should show. Example: `<Todo>Image: old homepage, mostly announcements, nothing to act on.</Todo>`
 - **Start each box with the type:** `Image:`, `Video:`, `Before/after:`, `Sequence:` or `Prototype link:`.
 - **Must-have vs. nice-to-have.** Visuals the story needs start with the type. Extra visuals that could help but aren't needed start with `Optional:`, e.g. `<Todo>Optional: Image: competitor dashboards from help centers.</Todo>`. Add 1 or 2 optional slots where a section is text only and a visual would help.
 - **One box per visual.** Don't group several images in one box.
 - **Hero:** if there's no hero image yet, use a plain placeholder `cover.png` in the theme colour, and put the hero brief in `heroTodo` in the front matter.
 - **Put each box right under the text it supports**, not all at the end.
 - **When the real image arrives**, swap the `<Todo>` for a `<Figure>`, `<ImagePair>` or `<Video>`, using the line from the box as the alt text or label.
-- The boxes show as orange TODO notes. Remind Garret that `showTodos: false` in `src/config.ts` hides them all before sharing.
+- If the site has a "todo" component, use it; otherwise use a plain placeholder the user can find. Remind them to remove or hide every placeholder before sharing.

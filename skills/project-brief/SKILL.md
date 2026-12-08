@@ -1,22 +1,22 @@
 ---
 name: project-brief
-description: "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever Garret starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if he never says \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes."
+description: "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever the user starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if they never say \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes."
 ---
 
 # Project brief
 
-The brief is the one page every later step reads, so Garret explains the project once. It's also what he shares with a PM, lead or client, so it has to be quick to scan and honest about what isn't known yet.
+The brief is the one page every later step reads, so the user explains the project once. It's also what they share with a PM, lead or client, so it has to be quick to scan and honest about what isn't known yet.
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## How it reads
 
@@ -27,13 +27,13 @@ The brief gets skimmed, not read. Keep every part short:
 - **Max 3 bullets** for problems, findings and goals. Pick the 3 that matter most.
 - **Clear and honest.** Say what's known, what's a guess and what's missing. Direct wording, no softening.
 - **No exaggerated words:** seamless, robust, powerful, revolutionary, game-changing, delightful, best-in-class, world-class, crucial, significantly, leverage, unlock, empower, cutting-edge, intuitive (unless tested).
-- Follow the plain-tone-writer skill too: plain words, short sentences, no jargon, no em dashes.
+- Follow the user's tone-of-voice skill too, if they have one (for example one made with voice-finder): plain words, short sentences, no jargon, no em dashes.
 
 ## Step 1: Gather, then ask once
 
-Start with what's already there: the conversation, shared files or links, an existing brief if this is an update, and any research he mentions. Then ask for what's missing in **one short message** (use the question tool if it's there). Give a default for each so he can just say "go".
+Start with what's already there: the conversation, shared files or links, an existing brief if this is an update, and any research they mention. Then ask for what's missing in **one short message** (use the question tool if it's there). Give a default for each so they can just say "go".
 
-Always ask (unless he already said):
+Always ask (unless they already said):
 - **Output:** Google Doc (default), Claude Doc, or a markdown file in the project
 - **Is it a portfolio piece?** Decides whether the case study notes get added
 
@@ -51,11 +51,11 @@ Nice to have (default it, or mark it as a gap):
 - Competitors, references, feel words (for new UI)
 - What's in version 1 and what waits
 
-Don't run a long interview. If he gave a lot, skip the questions and write.
+Don't run a long interview. If they gave a lot, skip the questions and write.
 
 ## Step 2: Push back where it's vague
 
-A brief only helps if the next step can act on it. Fix these with him before writing, or flag them in the brief:
+A brief only helps if the next step can act on it. Fix these with them before writing, or flag them in the brief:
 
 - **A solution posing as a problem.** "Users need a dashboard" is a solution. Ask what they can't do today.
 - **A goal you can't measure.** "Make it easy" becomes "Log a workout in under 30 seconds".
@@ -63,7 +63,7 @@ A brief only helps if the next step can act on it. Fix these with him before wri
 - **Too much for version 1.** Suggest what moves to "Not now", and why.
 - **A timeline that doesn't fit the work.** Say so plainly, and offer what to cut or what date is realistic.
 
-Never invent facts, numbers, names, baselines or research. Watch the business problems and metrics most: a plausible claim like "users who skip logging churn more" is still made up unless he said it or data shows it. Unknowns go in `[square brackets]` with a short prompt, e.g. `[Current conversion rate?]`. Guesses he agrees to go under **Assumptions to test**.
+Never invent facts, numbers, names, baselines or research. Watch the business problems and metrics most: a plausible claim like "users who skip logging churn more" is still made up unless they said it or data shows it. Unknowns go in `[square brackets]` with a short prompt, e.g. `[Current conversion rate?]`. Guesses they agree to go under **Assumptions to test**.
 
 ## Step 3: Propose UX activities and a timeline
 
@@ -243,18 +243,18 @@ For each: the choice, why, and what I ruled out.
 - What didn't improve:
 ```
 
-Fill Basics and The problem from Part 1, so he doesn't repeat himself.
+Fill Basics and The problem from Part 1, so they don't repeat themselves.
 
 ## Step 5: Deliver it
 
 **Google Doc (default).** The look comes from a style file in `styles/`, so every brief matches. Don't hand-write the HTML; the script does the styling.
-- `garret` (default): Fraunces headings (title in Fraunces Black), Inter body, Site Black and grey only, tables with a shaded header row and no borders, Quick summary in a shaded box.
+- `default`: Fraunces headings (title in Fraunces Black), Inter body, black and grey only, tables with a shaded header row and no borders, Quick summary in a shaded box.
 - `classic-serif`: an example of another look (Lora throughout, light borders).
-- Someone else's style: copy `styles/garret.json` to `styles/<name>.json` and change the fonts, colors, sizes and borders. Fonts must be ones Google Docs offers. If the person isn't Garret, or he asks for a different look, ask which style to use (or offer to make one) before writing.
+- Someone else's style: copy `styles/default.json` to `styles/<name>.json` and change the fonts, colors, sizes and borders. Fonts must be ones Google Docs offers. If the person isn't the user, or they ask for a different look, ask which style to use (or offer to make one) before writing.
 1. Write the brief as markdown first (the structure above), to a file. Keep the format the script expects: the status line starts with `Status:`, label/value tables start with an empty header row `| | |`, and the summary sits under `## Quick summary`.
-2. Convert it: `python3 <this skill's folder>/scripts/brief_to_html.py brief.md --style garret > brief.html` (in Claude Code the folder is `~/.claude/skills/project-brief/`).
+2. Convert it: `python3 <this skill's folder>/scripts/brief_to_html.py brief.md --style default > brief.html` (in Claude Code the folder is `~/.claude/skills/project-brief/`).
 3. Upload with the Google Drive connector's `create_file`: `title` "<Name> Design Brief", `contentMimeType` "text/html", and the HTML as the content (a file reference if the tool offers one, otherwise `textContent`). Drive turns it into a real Google Doc.
-4. Finish the doc. Docs drops a few things on import: the heavy title weight, rows that shouldn't split across pages, header rows that repeat, and headings that should stay with their table. Read the doc once (`read_doc`), save the JSON it returns to a file, then run `python3 <this skill's folder>/scripts/doc_fixups.py read_doc.json --style garret > requests.json` and pass that list as `requests` in one `update_doc` call.
+4. Finish the doc. Docs drops a few things on import: the heavy title weight, rows that shouldn't split across pages, header rows that repeat, and headings that should stay with their table. Read the doc once (`read_doc`), save the JSON it returns to a file, then run `python3 <this skill's folder>/scripts/doc_fixups.py read_doc.json --style default > requests.json` and pass that list as `requests` in one `update_doc` call.
 5. Check it: read the doc back and confirm the headings, tables and summary box came through. If you can export a PDF, look at the pages for a table or heading left alone at the bottom of a page.
 - If Drive isn't connected, say so in one line and offer a Claude Doc or markdown file instead.
 - In claude.ai without a shell, write the HTML by hand using the values in the style file and the CSS in the script's `load_style()`.
@@ -262,10 +262,10 @@ Fill Basics and The problem from Part 1, so he doesn't repeat himself.
 **Claude Doc.** Use the docs skill.
 
 **Markdown file.** Save it where the next steps look:
-- Portfolio piece: `selected-work/<slug>-brief.md` in the portfolio repo (`~/Desktop/New Portfolio/garret-portfolio`; on the Claude app's device bridge it's `$HOME/mnt/garret-portfolio`). new-case-study reads it from there.
+- Portfolio piece: `<slug>-brief.md` next to the project's case study material. new-case-study reads it from there.
 - Code project: `brief.md` in the project root, plus a line in its `CLAUDE.md` (create one if missing): `Read brief.md before planning or building anything.`
 
-**Google Doc for a portfolio piece or code project:** also save the markdown file above, so the other skills can read it, and put the Google Doc link under Resources. The Google Doc is the one he shares. When something changes, update both.
+**Google Doc for a portfolio piece or code project:** also save the markdown file above, so the other skills can read it, and put the Google Doc link under Resources. The Google Doc is the one they share. When something changes, update both.
 
 The slug is lowercase with dashes, e.g. `rep-log`. If a brief already exists, update it instead of making a second one.
 

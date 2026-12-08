@@ -8,7 +8,7 @@ put them back:
   - no table row splits across a page (so the summary box stays whole)
   - table header rows repeat when a table runs onto the next page
 
-Usage:  python3 doc_fixups.py read_doc.json [--style garret] > requests.json
+Usage:  python3 doc_fixups.py read_doc.json [--style default] > requests.json
 Then pass the printed list as `requests` to update_doc.
 """
 import argparse
@@ -26,7 +26,7 @@ def utf16_len(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("doc_json")
-    ap.add_argument("--style", default="garret")
+    ap.add_argument("--style", default="default")
     args = ap.parse_args()
 
     path = args.style if args.style.endswith(".json") else os.path.join(STYLES_DIR, args.style + ".json")

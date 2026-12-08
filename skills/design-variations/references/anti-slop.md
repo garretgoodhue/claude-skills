@@ -58,7 +58,7 @@ These are the things AI design falls back to when nobody makes a choice. None of
 |---|---|
 | "Unlock", "elevate", "seamless", "supercharge", "revolutionize", "next-level", "effortless", "empower" | Say what it does: "Send invoices in two clicks." |
 | "The all-in-one platform for…" | Say who it's for and the one thing it does best. |
-| Made-up stats ("10x faster", "99.9% uptime", "Trusted by 10,000+ teams") | Real numbers from Garret, or `[number]` placeholders. |
+| Made-up stats ("10x faster", "99.9% uptime", "Trusted by 10,000+ teams") | Real numbers from the user, or `[number]` placeholders. |
 | Fake testimonials, fake logos, fake names like "Sarah K., Product Lead" | Leave the slot out, or a clearly marked placeholder. |
 | Lorem ipsum | Real copy, or a short honest placeholder that says what goes there. |
 | Three-word headline + vague subhead | A headline a person would say out loud. |

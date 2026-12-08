@@ -1,6 +1,6 @@
 ---
 name: bias-checker
-description: "Reviews surveys, interview guides and screeners for biased, leading or confusing questions, flags each problem with the type of bias and why it matters, and suggests a more neutral version that still sounds like Garret (or whoever wrote it), not like a textbook. Also checks answer options, scales and question order. Use whenever Garret shares research questions to check before they go out, or says things like \"check this survey for bias\", \"is this question leading\", \"review my interview guide\", \"make these questions neutral\", \"sanity check my screener\" or \"will this survey give me honest answers\". Use it before survey-cleaner, survey-analyzer and research-distiller: those work with answers, this one fixes the questions."
+description: "Reviews surveys, interview guides and screeners for biased, leading or confusing questions, flags each problem with the type of bias and why it matters, and suggests a more neutral version that still sounds like the user (or whoever wrote it), not like a textbook. Also checks answer options, scales and question order. Use whenever the user shares research questions to check before they go out, or says things like \"check this survey for bias\", \"is this question leading\", \"review my interview guide\", \"make these questions neutral\", \"sanity check my screener\" or \"will this survey give me honest answers\". Use it before survey-cleaner, survey-analyzer and research-distiller: those work with answers, this one fixes the questions."
 ---
 
 # Bias checker
@@ -11,14 +11,14 @@ The fixes keep the writer's own voice. A neutral question doesn't have to sound 
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## What it works on
 
@@ -26,7 +26,7 @@ Work only from what Garret gave you, what's in the files, and what you actually 
 - Interview and usability test guides, including task prompts
 - Screeners and intro or consent text shown before the questions
 
-If he shares a form link you can't open, ask him to paste the questions or export them.
+If they share a form link you can't open, ask them to paste the questions or export them.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ You need two things. If either is missing and it would change the review, ask on
 1. **What the research is trying to learn.** A question is only "leading" against a goal. "How much do you love dark mode?" is leading. Asking how people feel about dark mode is fine. If there's a brief or hypothesis, read it.
 2. **Who will answer.** Customers, a general panel, colleagues, kids, people in another language. Words that are clear to designers can be jargon to everyone else.
 
-If he just pastes questions and says "check this", go ahead and mark the goal and audience as assumptions.
+If they just paste questions and says "check this", go ahead and mark the goal and audience as assumptions.
 
 ## Steps
 
@@ -46,7 +46,7 @@ Before judging anything, read the whole draft once and note how it sounds:
 - Casual or formal? Contractions ("you're") or not?
 - "You" or "users"? First names? Emoji?
 - Short and punchy, or longer and warmer?
-- Words and phrases he keeps using (keep these unless they cause the bias)
+- Words and phrases they keep using (keep these unless they cause the bias)
 - Language and spelling (US or UK English, or another language)
 
 Write this down as a 2 to 3 line "voice note" at the top of the review. Every rewrite has to match it. If a rewrite sounds like a different person wrote it, it's wrong even if it's neutral.
@@ -77,11 +77,11 @@ Don't flag things just to have something to say. If a question is fine, it's fin
 - **Medium:** likely to nudge answers or confuse some people.
 - **Low:** small polish. Fine to leave if time is short.
 
-### 4. Rewrite in his voice
+### 4. Rewrite in their voice
 
 For each flagged question, write one suggested version:
 
-- Fix only the bias. Keep his words, length and tone where they aren't the problem.
+- Fix only the bias. Keep their words, length and tone where they aren't the problem.
 - Neutral, not cold. "How did checkout go for you?" beats "Please rate your checkout experience on the following dimensions."
 - Ask about what people did, not what they would do, when the goal allows it.
 - When you change answer options, show the full new set.
@@ -106,14 +106,14 @@ Keep it scannable. Use this structure:
 
 **Flow and order:** anything about the survey as a whole, like order effects, length, a sensitive question too early, or a missing screen-out.
 
-**Clean version:** the full question list with all fixes applied, ready to paste, in the original order and format. Only include it if he asked for it or more than a few questions changed. Otherwise offer it in one line.
+**Clean version:** the full question list with all fixes applied, ready to paste, in the original order and format. Only include it if they asked for it or more than a few questions changed. Otherwise offer it in one line.
 
 **Assumptions I made:** only if there were any.
 
-If he asks for a file, write the clean version as a .md or .docx next to the original. Don't change his original file unless he asks.
+If they ask for a file, write the clean version as a .md or .docx next to the original. Don't change their original file unless they ask.
 
 ## Related skills
 
 - `ux-research-methods` if the real problem is that a survey is the wrong method
 - `survey-cleaner`, `survey-analyzer` and `research-distiller` once the answers are in
-- `plain-tone-writer` for the intro text and invite email
+- the user's tone-of-voice skill (see voice-finder) for the intro text and invite email

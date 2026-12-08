@@ -6,7 +6,7 @@ Usage:  python3 brief_to_html.py brief.md > brief.html
 Usage:  python3 brief_to_html.py brief.md --style classic-serif > brief.html
 
 The look comes from a style file in ../styles/ (fonts, colors, sizes, borders).
-"garret" is the default. Copy one to make your own.
+"default" is the default. Copy one to make your own.
 
 Upload the HTML with the Drive connector's create_file (contentMimeType
 "text/html") and Drive converts it into a Google Doc that keeps the styling,
@@ -24,14 +24,14 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STYLES_DIR = os.path.join(os.path.dirname(HERE), "styles")
-DEFAULT_STYLE = "garret"
+DEFAULT_STYLE = "default"
 
 # Filled by load_style(). Keys: BODY, P, H1, H2, H3, STATUS, TABLE, TD, TD_STRIPE, TH, LEAD, GAP, BOX_TD, UL, LI
 S = {}
 
 
 def load_style(name_or_path):
-    """Read a style file: a name in styles/ (e.g. "garret") or a path to a .json file."""
+    """Read a style file: a name in styles/ (e.g. "default") or a path to a .json file."""
     path = name_or_path if name_or_path.endswith(".json") else os.path.join(STYLES_DIR, name_or_path + ".json")
     st = json.load(open(path, encoding="utf-8"))
     body = f"font-family:'{st['body_font']}';font-size:{st['body_size']}pt;line-height:1.4;color:{st['text']};"
@@ -198,7 +198,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Markdown brief to styled HTML for Google Docs.")
     ap.add_argument("brief", nargs="?", help="markdown file (default: stdin)")
     ap.add_argument("--style", default=DEFAULT_STYLE,
-                    help="style name in styles/ or a path to a .json style file (default: garret)")
+                    help="style name in styles/ or a path to a .json style file (default: default)")
     args = ap.parse_args()
     st = load_style(args.style)
     src = open(args.brief, encoding="utf-8").read() if args.brief else sys.stdin.read()

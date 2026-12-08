@@ -1,40 +1,40 @@
 ---
 name: design-variations
-description: "Generates 1 to 3 truly different design variations of a screen, page, component or visual, and steers away from generic AI-looking output (purple gradients, glow, card grids, fake stats, filler copy). Each variation gets its own named direction, real content, and an honest trade-off, then a pick. Use whenever Garret asks Claude to design, mock up, explore, or generate options for a UI, landing page, dashboard, app screen, component, poster or slide, in code, HTML, an artifact, Paper or Figma. Trigger on phrases like \"give me a few options\", \"design variations\", \"explore some directions\", \"mock this up\", \"design this screen\", \"make 3 versions\", \"try a different look\", or \"this looks too AI\". Use it even when he asks for one design: it then makes one, with the same anti-slop rules."
+description: "Generates 1 to 3 truly different design variations of a screen, page, component or visual, and steers away from generic AI-looking output (purple gradients, glow, card grids, fake stats, filler copy). Each variation gets its own named direction, real content, and an honest trade-off, then a pick. Use whenever the user asks Claude to design, mock up, explore, or generate options for a UI, landing page, dashboard, app screen, component, poster or slide, in code, HTML, an artifact, Paper or Figma. Trigger on phrases like \"give me a few options\", \"design variations\", \"explore some directions\", \"mock this up\", \"design this screen\", \"make 3 versions\", \"try a different look\", or \"this looks too AI\". Use it even when they ask for one design: it then makes one, with the same anti-slop rules."
 ---
 
 # Design variations
 
-Goal: give Garret 1 to 3 design options that are actually different from each other, and that don't look like every other AI-made screen. Each option has a clear idea behind it, uses real content, and says what it gives up. Then pick one and say why.
+Goal: give the user 1 to 3 design options that are actually different from each other, and that don't look like every other AI-made screen. Each option has a clear idea behind it, uses real content, and says what it gives up. Then pick one and say why.
 
 AI design tends to drift to the average: the same layout, the same fonts, the same purple, the same three feature cards. This skill exists to stop that drift. The rules below are not taste for its own sake. They force a decision at each point where AI would normally take the default.
 
 ## Assumptions
 
-Work only from what Garret gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
+Work only from what the user gave you, what's in the files, and what you actually checked. Don't guess your way past a gap.
 
-- **Ask when it matters.** If a missing detail would change the result, ask him one short question instead of guessing.
+- **Ask when it matters.** If a missing detail would change the result, ask them one short question instead of guessing.
 - **Mark small guesses.** If something minor is missing and you go ahead, write it inline as **[Assumption: what you assumed]**, then list every assumption at the end under "Assumptions I made" (or wherever this skill already says to list them). If you made none, leave the list out.
 - **Keep guesses ordinary.** Pick the plain, most likely reading. No bold leaps, no reading between the lines, no filling gaps with something that sounds good.
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
-- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+- **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
 ## How many variations
 
-- He names a number: make that many (1 to 3). If he asks for more than 3, make 3 and say why: more options means thinner ideas.
-- He names none: make 3 for a new page, screen or visual. Make 1 for a small fix or a single component inside an existing design, and offer more.
+- They name a number: make that many (1 to 3). If they ask for more than 3, make 3 and say why: more options means thinner ideas.
+- They name none: make 3 for a new page, screen or visual. Make 1 for a small fix or a single component inside an existing design, and offer more.
 - "Make it less AI" on an existing design: 1 fixed version first, then offer 2 more directions.
 
 ## Step 1: Get the brief straight
 
-Before drawing anything, know these. Take them from his message, the files, the project or the existing site.
+Before drawing anything, know these. Take them from their message, the files, the project or the existing site.
 
 1. **What it is** (landing page, settings screen, empty state, poster).
 2. **Who uses it, and the one job it has to do.** Not three jobs. One. If the screen has to sell, inform and onboard, ask which comes first.
 3. **Real content.** Headlines, labels, data, product name. If there's a codebase, site or doc, pull the words from there.
 4. **Fixed constraints.** Brand colors, fonts, design system, platform (web, iOS, Android), size, dark or light.
-5. **Medium.** Where the output goes: code in the project, an HTML file, a Claude artifact, Paper, Figma. If he didn't say, use what the session already uses. **[Assumption]** if you pick.
+5. **Medium.** Where the output goes: code in the project, an HTML file, a Claude artifact, Paper, Figma. If they didn't say, use what the session already uses. **[Assumption]** if you pick.
 
 If the one job or the content is missing and you can't find it, ask one short question. Don't invent product facts to fill the gap. Use a clearly fake placeholder like `[Product name]` or `[Price]` instead, and list it.
 
@@ -42,7 +42,7 @@ If the one job or the content is missing and you can't find it, ask one short qu
 
 ## Step 2: Pick directions that really differ
 
-Write a short direction for each variation before making any of them. Show these to Garret in the final answer.
+Write a short direction for each variation before making any of them. Show these to the user in the final answer.
 
 Each direction has:
 
@@ -56,7 +56,7 @@ Each direction has:
 
 **Make them differ on at least two of these axes:** layout structure, type voice, color stance (quiet, loud, monochrome), density (airy vs packed), and how the content is ordered. Three versions of the same card grid in different colors is one idea, not three. If two directions feel close, replace one.
 
-A good set often looks like: one safe but sharp option that fits the brief closely, one that pushes a single idea hard, and one that reorders the content in a way he might not expect. See references/directions.md for more ways to split directions.
+A good set often looks like: one safe but sharp option that fits the brief closely, one that pushes a single idea hard, and one that reorders the content in a way they might not expect. See references/directions.md for more ways to split directions.
 
 ## Step 3: Make them
 
