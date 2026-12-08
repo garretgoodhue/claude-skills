@@ -65,10 +65,10 @@
       "group": "Design",
       "part": "work",
       "summary": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
-      "description": "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide for AI generation.",
+      "description": "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide. Use when starting a new app or brand and picking a look, style or visual direction, before prototyping, or to stand apart from competitors and generic AI looks.",
       "path": "skills/mood-board/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/mood-board",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "name": "design-variations",
@@ -79,6 +79,16 @@
       "path": "skills/design-variations/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/design-variations",
       "updated": "2026-12-07"
+    },
+    {
+      "name": "prototype-builder",
+      "group": "Design",
+      "part": "work",
+      "summary": "Builds a clickable prototype of a flow for the devices I pick, at low, mid or high fidelity, in HTML, Figma or Paper.",
+      "description": "Build a clickable prototype of a user flow for chosen devices at low, mid or high fidelity, in HTML, Figma or Paper. Use whenever Garret wants a prototype, clickable flow, wireframes or screens to test.",
+      "path": "skills/prototype-builder/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/prototype-builder",
+      "updated": "2026-12-08"
     },
     {
       "name": "preso",
@@ -171,14 +181,14 @@
       "updated": "2026-12-07"
     },
     {
-      "name": "plain-tone-writer",
-      "group": "Writing",
+      "name": "skill-reviewer",
+      "group": "Skills",
       "part": "work",
-      "summary": "Keeps everything Claude writes for me plain, direct and jargon-free.",
-      "description": "Rewrites or drafts emails, messages, and workflow copy in Garret's natural voice - plain, down-to-earth, jargon-free language that's easy for anyone to understand. Use this any time Garret asks to draft, write, rewrite, or automate an email, Slack message, status update, or any outbound communication, even if he doesn't explicitly mention \"tone\" or \"style.\" Also use it to review or clean up text someone else wrote before it goes out under his name.",
-      "path": "skills/plain-tone-writer/SKILL.md",
-      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/plain-tone-writer",
-      "updated": "2026-12-07"
+      "summary": "Checks my skills for gaps, broken links and weak triggers, and explains how they chain together.",
+      "description": "Review Garret's own skills for gaps, broken links and weak triggers, check them against skill best practices, and explain when and how to use each one and how they chain together. Then offer ready-to-save fixes. Use whenever he asks to review, audit, check, tidy or health-check his skills, asks which skill to use for something, how his skills fit together, what skills he's missing, or why a skill didn't kick in, even if he only names one skill.",
+      "path": "skills/skill-reviewer/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/skill-reviewer",
+      "updated": "2026-12-08"
     },
     {
       "name": "workout-programmer",

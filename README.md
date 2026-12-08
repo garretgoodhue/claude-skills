@@ -1,6 +1,6 @@
 # Claude skills
 
-19 skills I built so Claude works the way I do as a product designer:
+20 skills I built so Claude works the way I do as a product designer:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -20,7 +20,7 @@ Portfolio  case-study-outline → portfolio-showcase-writer → new-case-study
 Job hunt   job-application-page · interview-deck-builder · interview-practice-coach
 ```
 
-Every skill writes in my plain voice through `plain-tone-writer`, and none of them
+Every skill writes in my plain voice (through a private `plain-tone-writer` skill), and none of them
 makes up numbers, quotes or results. Gaps get flagged instead.
 
 ## Work
@@ -47,6 +47,7 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 |---|---|
 | [mood-board](skills/mood-board/SKILL.md) | Builds a mood board in Figma and a reusable style guide for AI-generated screens. |
 | [design-variations](skills/design-variations/SKILL.md) | Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made. |
+| [prototype-builder](skills/prototype-builder/SKILL.md) | Builds a clickable prototype of a flow for the devices I pick, at low, mid or high fidelity, in HTML, Figma or Paper. |
 
 ### Present
 
@@ -72,11 +73,11 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
 
-### Writing
+### Skills
 
 | Skill | What it does |
 |---|---|
-| [plain-tone-writer](skills/plain-tone-writer/SKILL.md) | Keeps everything Claude writes for me plain, direct and jargon-free. |
+| [skill-reviewer](skills/skill-reviewer/SKILL.md) | Checks my skills for gaps, broken links and weak triggers, and explains how they chain together. |
 
 ## Personal
 

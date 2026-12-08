@@ -52,6 +52,7 @@ CATALOG = [
     {"group": "Design", "part": "work", "skills": {
         "mood-board": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
         "design-variations": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
+        "prototype-builder": "Builds a clickable prototype of a flow for the devices I pick, at low, mid or high fidelity, in HTML, Figma or Paper.",
     }},
     {"group": "Present", "part": "work", "skills": {
         "preso": "Checks a research readout's structure, or builds one from findings, so every hypothesis gets an answer.",
@@ -68,8 +69,9 @@ CATALOG = [
         "interview-practice-coach": "Runs mock interviews one question at a time, with STAR feedback.",
         "design-challenge-prep": "Practice for whiteboard, take-home and portfolio presentation challenges.",
     }},
-    {"group": "Writing", "part": "work", "skills": {
-        "plain-tone-writer": "Keeps everything Claude writes for me plain, direct and jargon-free.",
+    # plain-tone-writer is private on purpose: it holds real emails and personal details.
+    {"group": "Skills", "part": "work", "skills": {
+        "skill-reviewer": "Checks my skills for gaps, broken links and weak triggers, and explains how they chain together.",
     }},
     {"group": "Training", "part": "personal", "skills": {
         "workout-programmer": "Plans 4 to 6 week training blocks for friends and clients, with injury workarounds.",
@@ -97,7 +99,7 @@ def newest_source(name):
         return None
     best = max(found, key=lambda d: os.path.getmtime(os.path.join(d, "SKILL.md")))
     pending = PENDING_SKILLS.format(name=name)
-    if best != pending and os.path.isdir(pending):
+    if best != pending and os.path.isdir(pending) and "--dry" not in sys.argv:
         shutil.rmtree(pending)  # claude.ai has caught up
     return best
 
@@ -227,7 +229,7 @@ def build_index():
         "Job hunt   job-application-page · interview-deck-builder · interview-practice-coach",
         "```",
         "",
-        "Every skill writes in my plain voice through `plain-tone-writer`, and none of them",
+        "Every skill writes in my plain voice (through a private `plain-tone-writer` skill), and none of them",
         "makes up numbers, quotes or results. Gaps get flagged instead.",
         "",
         "## Work",

@@ -1,13 +1,11 @@
 ---
 name: "mood-board"
-description: "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide for AI generation."
+description: "Make a mood board for an app or product (competitors, imagery, colors, type, UI bits) as a Figma artboard, plus a reusable style guide. Use when starting a new app or brand and picking a look, style or visual direction, before prototyping, or to stand apart from competitors and generic AI looks."
 ---
 
 # Mood board
 
 Goal: help Garret pick a look for an app fast. Output is one Figma artboard he can tweak, plus a short style guide file that later AI work can follow.
-
-Keep all talk short and plain. No jargon.
 
 ## Assumptions
 
@@ -19,6 +17,17 @@ Work only from what Garret gave you, what's in the files, and what you actually 
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
 - **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling (plain-tone-writer).
+
+## When to use it
+
+- **Starting a new app or brand:** the problem and user are clear, but the look isn't yet.
+- **Picking a style direction:** he wants a few looks side by side to choose from.
+- **Standing apart:** the design needs to look different from competitors and from the generic AI-made look.
+- **Before prototyping:** set colors, type and components first, so the prototype-builder skill has a look to follow.
+
+Not for when the style is already set and he's building screens. Use the existing style guide there.
+
+Keep all talk short and plain. No jargon.
 
 ## 1. Get a quick brief
 
@@ -93,4 +102,4 @@ When Garret says he tweaked the board:
 
 ## 7. Wrap up
 
-Reply with: the Figma link, the style guide file, and one line asking which direction he likes or what to change. Nothing more.
+Reply with: the Figma link, the style guide file, and one line asking which direction he likes or what to change. Once a direction is chosen, offer to build first screens with the prototype-builder skill. Nothing more.
