@@ -1,6 +1,6 @@
 # Claude skills for product designers
 
-21 skills that help Claude work the way a product designer does:
+22 skills that help Claude work the way a product designer does:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -18,9 +18,9 @@ Design     mood-board → prototype-builder                 │
                │                                          ▼
 Build      Claude Code reads the brief            Present   preso
                │
-Portfolio  case-study-outline → portfolio-showcase-writer → new-case-study
+Portfolio  case-study-outline → portfolio-showcase-writer → new-portfolio-page
                                                           + portfolio-media
-Job hunt   job-application-page · interview-deck-builder · interview-practice-coach
+Job hunt   job-application-page · case-study-presentation → interview-deck-builder · interview-practice-coach
 ```
 
 None of them makes up numbers, quotes or results. Gaps get flagged instead.
@@ -62,9 +62,9 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 
 | Skill | What it does |
 |---|---|
-| [case-study-outline](skills/case-study-outline/SKILL.md) | Turns rough notes into a 7-part case study outline with the gaps flagged. |
-| [portfolio-showcase-writer](skills/portfolio-showcase-writer/SKILL.md) | Writes a skimmable case study that leads with results. |
-| [new-case-study](skills/new-case-study/SKILL.md) | Turns a folder of project material into a finished draft case study page on your site. |
+| [case-study-outline](skills/case-study-outline/SKILL.md) | The plan: turns rough notes into a 7-part case study outline that the other portfolio skills build on. |
+| [portfolio-showcase-writer](skills/portfolio-showcase-writer/SKILL.md) | The teaser: a skimmable case study that leads with results, written to land the interview. |
+| [new-portfolio-page](skills/new-portfolio-page/SKILL.md) | Turns a folder of project material into a finished draft case study page on your site, ready to build and publish. |
 | [portfolio-media](skills/portfolio-media/SKILL.md) | Makes the screenshots, before/afters and videos for case studies in one consistent style. |
 | [job-application-page](skills/job-application-page/SKILL.md) | Ranks your projects against a job listing and makes a tailored, unlisted page for that application. |
 
@@ -72,7 +72,8 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 
 | Skill | What it does |
 |---|---|
-| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds an interview deck from your case studies, with speaker notes. |
+| [case-study-presentation](skills/case-study-presentation/SKILL.md) | The deep dive: one case study as interview slides in Figma, tailored to the job description. |
+| [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds the whole interview deck (about me, case studies, why me), with speaker notes. |
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
 

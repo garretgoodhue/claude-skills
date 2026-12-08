@@ -1,11 +1,11 @@
 ---
 name: "case-study-outline"
-description: "Turn the user's rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. Use before writing the full showcase with portfolio-showcase-writer."
+description: "Turn rough case study notes into a clean 7-part outline (Snapshot to Reflection) with gaps flagged. It is the shared plan the other portfolio skills build on: portfolio-showcase-writer, new-portfolio-page and case-study-presentation. Use first, whenever the user starts writing up or presenting a project."
 ---
 
 # Case Study Outline
 
-The user pastes messy notes for a UX/product case study. Turn them into a short, clean outline they can present from and build on. This is the planning step. The full written showcase comes later (portfolio-showcase-writer).
+The user pastes messy notes for a UX/product case study. Turn them into a short, clean outline they can present from and build on. This is the planning step, and the one source the other portfolio skills read from, so the teaser, the page and the interview deck all tell the same story.
 
 ## Assumptions
 
@@ -17,6 +17,14 @@ Work only from what the user gave you, what's in the files, and what you actuall
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
 - **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
+
+## Which portfolio skill to use
+
+- **case-study-outline (this one):** the plan. Turns rough notes into the 7-part outline the other skills read from. Start here.
+- **portfolio-showcase-writer:** the teaser. A skimmable write-up that gets recruiters and hiring managers to ask for an interview.
+- **new-portfolio-page:** the page. Builds the case study page on the site, ready to build and publish.
+- **case-study-presentation:** the deep dive. One case study as slides for the interview, tailored to the job.
+- **interview-deck-builder:** the whole interview deck. About me, experience, 1 to 3 case studies, why me. It uses case-study-presentation for each case study in it.
 
 ## Voice
 
@@ -103,4 +111,4 @@ End with a short **Things to fix before presenting** list. Look for:
 
 ## Output
 
-Give the outline in chat, not a file, unless they ask for one. Keep it short. No intro paragraph beyond one line.
+Give the outline in chat. Keep it short. No intro paragraph beyond one line. Then offer to save it as `<slug>-outline.md` next to the project material, where the other portfolio skills look for it, and to go on with the next one (usually portfolio-showcase-writer or new-portfolio-page).

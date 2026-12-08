@@ -1,6 +1,6 @@
 ---
 name: portfolio-showcase-writer
-description: Write a portfolio case study or project "showcase" for a UX/product design project. Use this whenever the user wants to write up a project for their portfolio, draft a case study, build a showcase page, or turn a finished project into content recruiters and hiring managers can skim quickly. Trigger even if they don't say "case study" - e.g. "help me write up my emotion app for my portfolio", "turn this project into a showcase", "draft the case study for X". Also use if they ask about hero sections, before/after comparisons, results/metrics sections, or how to structure a project page for a portfolio site.
+description: Write the portfolio teaser for a UX/product design project: a skimmable showcase whose job is to land the interview. Use this whenever the user wants to write up a project for their portfolio, draft a case study, build a showcase page, or turn a finished project into content recruiters and hiring managers can skim quickly. Trigger even if they don't say "case study" - e.g. "help me write up my emotion app for my portfolio", "turn this project into a showcase", "draft the case study for X". Also use if they ask about hero sections, before/after comparisons, results/metrics sections, or how to structure a project page for a portfolio site.
 ---
 
 # Portfolio Showcase Writer
@@ -16,7 +16,17 @@ Work only from what the user gave you, what's in the files, and what you actuall
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
 - **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
 
+## Which portfolio skill to use
+
+- **case-study-outline:** the plan. Turns rough notes into the 7-part outline the other skills read from. Start here.
+- **portfolio-showcase-writer (this one):** the teaser. A skimmable write-up that gets recruiters and hiring managers to ask for an interview.
+- **new-portfolio-page:** the page. Builds the case study page on the site, ready to build and publish.
+- **case-study-presentation:** the deep dive. One case study as slides for the interview, tailored to the job.
+- **interview-deck-builder:** the whole interview deck. About me, experience, 1 to 3 case studies, why me. It uses case-study-presentation for each case study in it.
+
 ## What a showcase needs to do
+
+This is the teaser. Its job is to get the interview, so it shows enough to make them want more. The full detail is for the interview itself (case-study-presentation).
 
 Recruiters and hiring managers skim. They decide whether to keep reading in about 20 seconds. So the doc has to:
 - Lead with the strongest visual and a one-line hook, not a slow wind-up

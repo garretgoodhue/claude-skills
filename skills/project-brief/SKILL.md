@@ -1,6 +1,6 @@
 ---
 name: project-brief
-description: "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-case-study. Use whenever the user starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if they never say \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes."
+description: "Write a short, scannable design brief at the start of a new app, site, feature or design initiative: background, user and business problems, target users, success metrics, proposed UX activities, timeline, deliverables, stakeholders and open questions. Delivers it as a Google Doc, a Claude Doc or a markdown file, and the brief then feeds competitor-research, mood-board, the Claude Code build and later new-portfolio-page. Use whenever the user starts or plans something new (\"I want to build...\", \"new project\", \"new initiative\", \"app idea\", \"design brief\", \"help me scope this\", \"outline the goals\", \"plan the UX work\", \"kick off\"), even if they never say \"brief\". Also use to update a brief when scope, timeline, goals or a key decision changes."
 ---
 
 # Project brief
@@ -195,7 +195,7 @@ Items marked * are required.
 - <YYYY-MM-DD>: Brief created.
 ```
 
-**Portfolio piece?** Add this at the end so new-case-study can read the same file later. Leave it mostly empty, it fills in as the project goes:
+**Portfolio piece?** Add this at the end so new-portfolio-page can read the same file later. Leave it mostly empty, it fills in as the project goes:
 
 ```markdown
 # Case study notes (fill in as you go)
@@ -262,7 +262,7 @@ Fill Basics and The problem from Part 1, so they don't repeat themselves.
 **Claude Doc.** Use the docs skill.
 
 **Markdown file.** Save it where the next steps look:
-- Portfolio piece: `<slug>-brief.md` next to the project's case study material. new-case-study reads it from there.
+- Portfolio piece: `<slug>-brief.md` next to the project's case study material. new-portfolio-page reads it from there.
 - Code project: `brief.md` in the project root, plus a line in its `CLAUDE.md` (create one if missing): `Read brief.md before planning or building anything.`
 
 **Google Doc for a portfolio piece or code project:** also save the markdown file above, so the other skills can read it, and put the Google Doc link under Resources. The Google Doc is the one they share. When something changes, update both.

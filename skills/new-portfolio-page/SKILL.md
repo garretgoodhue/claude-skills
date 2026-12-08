@@ -1,9 +1,9 @@
 ---
-name: "new-case-study"
-description: "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on the user's portfolio site, with images, in one run. Use when the user hands over material for a new case study and wants a draft page, not just an outline."
+name: "new-portfolio-page"
+description: "Turn a folder of project material (notes, docs, data, screens, Figma links) into a finished draft case study page on the user's portfolio site, with images, ready to build and publish, in one run. Use when the user hands over material for a new case study and wants a draft page, not just an outline."
 ---
 
-# New case study
+# New portfolio page
 
 The user drops raw material for a project. You turn it into a draft case study page on their site with copy and images already in place, then check it. **Run start to finish without stopping to ask.** Where something is missing, don't guess: leave a clear gap (see "Gaps") and keep going. They review everything at the end.
 
@@ -17,6 +17,14 @@ Work only from what the user gave you, what's in the files, and what you actuall
 - **Never make things up:** no facts, numbers, quotes, names, features, results or sources. Say "not found" or "I don't know" instead.
 - **Gaps and assumptions are different.** A gap (in this skill's own format, like brackets or a Todo) is something missing that you left empty. An assumption is something you filled in yourself. Mark both, and never let one pass as fact.
 - **Keep the tone plain and down to earth,** like a person talking: everyday words, short sentences, no hype or overselling.
+
+## Which portfolio skill to use
+
+- **case-study-outline:** the plan. Turns rough notes into the 7-part outline the other skills read from. Start here.
+- **portfolio-showcase-writer:** the teaser. A skimmable write-up that gets recruiters and hiring managers to ask for an interview.
+- **new-portfolio-page (this one):** the page. Builds the case study page on the site, ready to build and publish.
+- **case-study-presentation:** the deep dive. One case study as slides for the interview, tailored to the job.
+- **interview-deck-builder:** the whole interview deck. About me, experience, 1 to 3 case studies, why me. It uses case-study-presentation for each case study in it.
 
 ## 1. Learn the site first
 
