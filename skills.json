@@ -55,6 +55,33 @@
       "updated": "%cs"
     },
     {
+      "name": "user-journey-map",
+      "group": "Map and scope",
+      "summary": "Maps a user journey from research or notes on an editable board: stages, actions, thoughts, an emotion curve, pain points and ideas.",
+      "description": "Map a user journey for any app or feature from user research or notes, as an editable board in a classic journey map layout: stage columns, actions, screens, thoughts, an emotion curve, pain points and ideas. Use whenever the user wants a user journey, journey map or experience map, even from a rough idea. Feeds scope-and-roadmap and user-flow.",
+      "path": "skills/user-journey-map/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/user-journey-map",
+      "updated": "%cs"
+    },
+    {
+      "name": "scope-and-roadmap",
+      "group": "Map and scope",
+      "summary": "Writes the notes for a journey map: gaps, open questions, opportunities, scope options for you to choose from, and a roadmap.",
+      "description": "Turn a user journey map into a short notes doc: gaps, open questions, product and marketing opportunities, research to do, scope options for the first release and a roadmap. Lays out options and trade-offs and lets the user decide. Use whenever the user wants to scope a release, plan versions, find gaps in a journey or write up journey findings. Runs after user-journey-map and feeds user-flow.",
+      "path": "skills/scope-and-roadmap/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/scope-and-roadmap",
+      "updated": "%cs"
+    },
+    {
+      "name": "user-flow",
+      "group": "Map and scope",
+      "summary": "Maps one task screen by screen, with decisions, errors and empty states, ready for wireframes.",
+      "description": "Map a screen-by-screen user flow for one task, with entry points, decisions, branches, errors and empty states, from a journey map or a list of screens, ready for wireframes. Use whenever the user wants a user flow, task flow or screen flow. Runs after user-journey-map or scope-and-roadmap and feeds prototype-builder.",
+      "path": "skills/user-flow/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/user-flow",
+      "updated": "%cs"
+    },
+    {
       "name": "mood-board",
       "group": "Design",
       "summary": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",

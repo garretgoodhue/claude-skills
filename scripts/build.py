@@ -31,6 +31,11 @@ CATALOG = [
         "survey-analyzer": "Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating.",
         "research-distiller": "Distills research into facts, insights and opportunities, with evidence for every claim.",
     }},
+    {"group": "Map and scope", "skills": {
+        "user-journey-map": "Maps a user journey from research or notes on an editable board: stages, actions, thoughts, an emotion curve, pain points and ideas.",
+        "scope-and-roadmap": "Writes the notes for a journey map: gaps, open questions, opportunities, scope options for you to choose from, and a roadmap.",
+        "user-flow": "Maps one task screen by screen, with decisions, errors and empty states, ready for wireframes.",
+    }},
     {"group": "Design", "skills": {
         "mood-board": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
         "design-variations": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
@@ -158,6 +163,8 @@ def build_index():
         "               │",
         "Research   competitor-research     survey-cleaner → survey-analyzer",
         "               │                          └──────→ research-distiller",
+        "Map        user-journey-map → scope-and-roadmap           │",
+        "               │              └──→ user-flow              │",
         "Design     mood-board → prototype-builder                 │",
         "               │                                          ▼",
         "Build      Claude Code reads the brief            Present   preso",

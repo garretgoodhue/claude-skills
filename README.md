@@ -1,6 +1,6 @@
 # Claude skills for product designers
 
-22 skills that help Claude work the way a product designer does:
+25 skills that help Claude work the way a product designer does:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -14,6 +14,8 @@ Start      project-brief
                │
 Research   competitor-research     survey-cleaner → survey-analyzer
                │                          └──────→ research-distiller
+Map        user-journey-map → scope-and-roadmap           │
+               │              └──→ user-flow              │
 Design     mood-board → prototype-builder                 │
                │                                          ▼
 Build      Claude Code reads the brief            Present   preso
@@ -43,6 +45,14 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 | [survey-cleaner](skills/survey-cleaner/SKILL.md) | Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files. |
 | [survey-analyzer](skills/survey-analyzer/SKILL.md) | Does the survey math: counts, means, NPS, comparisons by country or wave, with a confidence rating. |
 | [research-distiller](skills/research-distiller/SKILL.md) | Distills research into facts, insights and opportunities, with evidence for every claim. |
+
+### Map and scope
+
+| Skill | What it does |
+|---|---|
+| [user-journey-map](skills/user-journey-map/SKILL.md) | Maps a user journey from research or notes on an editable board: stages, actions, thoughts, an emotion curve, pain points and ideas. |
+| [scope-and-roadmap](skills/scope-and-roadmap/SKILL.md) | Writes the notes for a journey map: gaps, open questions, opportunities, scope options for you to choose from, and a roadmap. |
+| [user-flow](skills/user-flow/SKILL.md) | Maps one task screen by screen, with decisions, errors and empty states, ready for wireframes. |
 
 ### Design
 
