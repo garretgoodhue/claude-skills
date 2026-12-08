@@ -70,6 +70,10 @@ CATALOG = [
         "design-challenge-prep": "Practice for whiteboard, take-home and portfolio presentation challenges.",
     }},
     # plain-tone-writer is private on purpose: it holds real emails and personal details.
+    # voice-finder is the public version: it helps anyone build their own tone skill.
+    {"group": "Writing", "part": "work", "skills": {
+        "voice-finder": "Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you.",
+    }},
     {"group": "Skills", "part": "work", "skills": {
         "skill-reviewer": "Checks my skills for gaps, broken links and weak triggers, and explains how they chain together.",
     }},

@@ -1,6 +1,6 @@
 # Claude skills
 
-20 skills I built so Claude works the way I do as a product designer:
+21 skills I built so Claude works the way I do as a product designer:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -72,6 +72,12 @@ makes up numbers, quotes or results. Gaps get flagged instead.
 | [interview-deck-builder](skills/interview-deck-builder/SKILL.md) | Builds an interview deck from my case studies, with speaker notes. |
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
+
+### Writing
+
+| Skill | What it does |
+|---|---|
+| [voice-finder](skills/voice-finder/SKILL.md) | Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you. |
 
 ### Skills
 

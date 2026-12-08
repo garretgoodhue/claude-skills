@@ -181,6 +181,16 @@
       "updated": "2026-12-07"
     },
     {
+      "name": "voice-finder",
+      "group": "Writing",
+      "part": "work",
+      "summary": "Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you.",
+      "description": "Helps anyone define their own writing voice for AI. Collects 3 to 5 real samples of their writing (emails, Slack or Teams messages) and a few short answers, pulls out their patterns (openers, closers, sentence length, how they ask for things, words they use and avoid), checks the result with them, then writes a personal tone skill they can install so Claude drafts in their voice. Use whenever someone says things like \"make Claude write like me\", \"find my voice\", \"define my tone\", \"my AI emails don't sound like me\", \"build a writing style skill for me\", \"capture how I write\" or \"make a tone of voice guide from my emails\".",
+      "path": "skills/voice-finder/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/voice-finder",
+      "updated": "2026-12-08"
+    },
+    {
       "name": "skill-reviewer",
       "group": "Skills",
       "part": "work",
