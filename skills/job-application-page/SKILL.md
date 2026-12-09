@@ -46,10 +46,15 @@ Show the user an overview they can scan, in this order:
    - **Why it fits:** which `R` items it shows and the evidence from the case study (a method, decision or
      result). Name the listing's words next to the proof, so the link is plain.
    - **Weak spot:** what a hiring manager for this role might find off (B2B vs consumer, old, NDA numbers, far
-     from the product area). Write "None" if there is none.
+     from the product area, unfinished notes or missing images). Write "None" if there is none.
 4. **Suggested 2 to 4** and in one line why this mix (what it covers together, which `R` items still go uncovered).
+   If one of the top 2 `R` items is left uncovered, offer **one swap** that covers it, and say what it gains and
+   what it costs.
 5. **Gaps:** things the role asks for that no case study shows.
 6. **Drafts worth finishing:** unfinished case studies that would fit, and what is left before they can go live.
+
+If a case study has open to-do notes (missing images, facts not yet confirmed), say how many in its block and
+which ones matter for this role. Never base a "why it fits" line on a fact a note says is unconfirmed.
 
 Facts only from the case studies. **Wait for the user to choose** before making the page.
 
@@ -73,10 +78,32 @@ What the page holds:
 Keep the page unlisted: a hard-to-guess URL (for example `<company>-<4 random letters/digits>`), `noindex`, and
 nothing on the public site linking to it. Once the link is sent, the URL never changes.
 
-## 4. Check and publish
+## 4. Fact-check, check and publish
 
-- Preview the page and check every link works and stays on the application page where it should.
-- **Publish only on an explicit yes.** Follow the user's own deploy steps.
+**Fact-check every "why it fits" line before showing the page.** Break each line into its claims and put each next
+to the line in the case study that backs it, quoted:
+
+| Project | Claim | Case study says |
+|---|---|---|
+| checkout-redesign | tested with 12 users | "We ran 12 moderated sessions over two weeks" |
+
+A claim with no matching line gets cut or rewritten, even if it sounds right. Watch for small add-ons that change
+who did what ("led", "with the product manager", "the team") or make a result bigger than the source. Show the user
+the table with the preview.
+
+Then check the page itself:
+
+- Every page loads, including any case study pages it links to.
+- Every page is marked `noindex`.
+- No site link leads off the application page to the rest of the site, unless the user wants that. Links to other
+  sites, email and images are fine.
+
+If the site has a dev server, a short script that fetches each page and checks these three things saves time on
+every future application. Fix anything that fails before showing the user, then look at the page yourself.
+
+**Publish only on an explicit yes.** Follow the user's own deploy steps. Once it's live, note the date it was sent
+next to the page (for example a comment in its data file, or a line in a job tracker), so the set of pages doubles
+as a record of where the user applied.
 
 ## Writing rules
 

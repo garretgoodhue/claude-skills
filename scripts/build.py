@@ -25,6 +25,7 @@ CATALOG = [
         "project-brief": "Writes a scannable design brief as a styled Google Doc: problems, users, metrics, UX activities and a timeline.",
     }},
     {"group": "Research", "skills": {
+        "ux-research-plan": "Turns rough notes, boards or a brief into a research plan people can sign off on, with outreach copy ready to paste.",
         "competitor-research": "Compares competitors in a feature matrix, with takeaways and recommendations.",
         "bias-checker": "Flags leading or biased survey and interview questions and suggests neutral versions.",
         "survey-cleaner": "Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files.",
@@ -37,6 +38,7 @@ CATALOG = [
         "user-flow": "Maps one task screen by screen, with decisions, errors and empty states, ready for wireframes.",
     }},
     {"group": "Design", "skills": {
+        "inspiration-board": "Puts real app icons and logos next to your own draft at the same sizes, with concrete moves to improve it.",
         "mood-board": "Builds a mood board in Figma and a reusable style guide for AI-generated screens.",
         "design-variations": "Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made.",
         "prototype-builder": "Builds a clickable prototype of a flow for the devices you pick, at low, mid or high fidelity, in HTML, Figma or Paper.",
@@ -70,6 +72,9 @@ CATALOG = [
         "interview-practice-coach": "Runs mock interviews one question at a time, with STAR feedback.",
         "design-challenge-prep": "Practice for whiteboard, take-home and portfolio presentation challenges.",
     }},
+    {"group": "Job search", "skills": {
+        "job-tracker-email-sync": "Reads your inbox for application confirmations, interview invites and rejections, and keeps your job tracker up to date.",
+    }},
     {"group": "Writing", "skills": {
         "voice-finder": "Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you.",
     }},
@@ -77,6 +82,7 @@ CATALOG = [
         "skill-reviewer": "Checks your skills for gaps, broken links and weak triggers, and explains how they chain together.",
     }},
     {"group": "Training", "skills": {
+        "client-performance-review": "Reviews a client's workout data and writes up estimated maxes, next loads, exercise ideas and questions to ask.",
         "workout-programmer": "Plans 4 to 6 week training blocks for friends and clients, with injury workarounds.",
     }},
 ]

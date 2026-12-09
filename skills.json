@@ -10,6 +10,15 @@
       "updated": "%cs"
     },
     {
+      "name": "ux-research-plan",
+      "group": "Research",
+      "summary": "Turns rough notes, boards or a brief into a research plan people can sign off on, with outreach copy ready to paste.",
+      "description": "Turn rough notes, sticky notes, Miro or FigJam boards, Figma screenshots, workshop output or a short brief into a shareable UX research plan, with method, target users, recruitment plan, outreach copy, research questions and expected outcomes. Use whenever someone wants to plan a user study, survey, interviews or usability test, write a research plan or brief, figure out who to recruit and how to reach them, or tidy messy research notes into a doc for stakeholders, even if they don't say \"research plan\".",
+      "path": "skills/ux-research-plan/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/ux-research-plan",
+      "updated": null
+    },
+    {
       "name": "competitor-research",
       "group": "Research",
       "summary": "Compares competitors in a feature matrix, with takeaways and recommendations.",
@@ -80,6 +89,15 @@
       "path": "skills/user-flow/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/user-flow",
       "updated": "%cs"
+    },
+    {
+      "name": "inspiration-board",
+      "group": "Design",
+      "summary": "Puts real app icons and logos next to your own draft at the same sizes, with concrete moves to improve it.",
+      "description": "Build a visual board of real app icons, logos and marks, side by side with the user's own draft at the same sizes. Use when designing or refining an icon, logo, favicon or symbol.",
+      "path": "skills/inspiration-board/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/inspiration-board",
+      "updated": null
     },
     {
       "name": "mood-board",
@@ -199,6 +217,15 @@
       "updated": "%cs"
     },
     {
+      "name": "job-tracker-email-sync",
+      "group": "Job search",
+      "summary": "Reads your inbox for application confirmations, interview invites and rejections, and keeps your job tracker up to date.",
+      "description": "Read the user's inbox for job application confirmations, interview invites and rejections, and update their job application tracker (a spreadsheet, Notion, Airtable, a Claude artifact or a plain file). Use for any request to update the job tracker, check for rejections, log new applications from email, or set up a tracker for a job search, even if they don't say \"sync\".",
+      "path": "skills/job-tracker-email-sync/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/job-tracker-email-sync",
+      "updated": null
+    },
+    {
       "name": "voice-finder",
       "group": "Writing",
       "summary": "Turns a few of your real emails and messages into a personal tone skill, so Claude writes like you.",
@@ -215,6 +242,15 @@
       "path": "skills/skill-reviewer/SKILL.md",
       "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/skill-reviewer",
       "updated": "%cs"
+    },
+    {
+      "name": "client-performance-review",
+      "group": "Training",
+      "summary": "Reviews a client's workout data and writes up estimated maxes, next loads, exercise ideas and questions to ask.",
+      "description": "Review a client's training data (Hevy or other app exports, Excel sheets, screenshots, injury notes) and write a performance summary with estimated maxes, next loads, exercise ideas, AI assumptions and questions for the client. Use when the user shares client workout data and wants a review or assessment.",
+      "path": "skills/client-performance-review/SKILL.md",
+      "url": "https://github.com/garretgoodhue/claude-skills/tree/main/skills/client-performance-review",
+      "updated": null
     },
     {
       "name": "workout-programmer",

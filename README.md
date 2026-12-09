@@ -1,6 +1,6 @@
 # Claude skills for product designers
 
-25 skills that help Claude work the way a product designer does:
+29 skills that help Claude work the way a product designer does:
 from the first brief, through research and design, to the case study and the interview.
 Each one is a `SKILL.md` file of plain instructions, some with small scripts.
 
@@ -40,6 +40,7 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 
 | Skill | What it does |
 |---|---|
+| [ux-research-plan](skills/ux-research-plan/SKILL.md) | Turns rough notes, boards or a brief into a research plan people can sign off on, with outreach copy ready to paste. |
 | [competitor-research](skills/competitor-research/SKILL.md) | Compares competitors in a feature matrix, with takeaways and recommendations. |
 | [bias-checker](skills/bias-checker/SKILL.md) | Flags leading or biased survey and interview questions and suggests neutral versions. |
 | [survey-cleaner](skills/survey-cleaner/SKILL.md) | Turns raw survey exports (Google Forms, Useberry and more) into clean, English, AI-ready files. |
@@ -58,6 +59,7 @@ Start with `voice-finder` if you want everything Claude writes to sound like you
 
 | Skill | What it does |
 |---|---|
+| [inspiration-board](skills/inspiration-board/SKILL.md) | Puts real app icons and logos next to your own draft at the same sizes, with concrete moves to improve it. |
 | [mood-board](skills/mood-board/SKILL.md) | Builds a mood board in Figma and a reusable style guide for AI-generated screens. |
 | [design-variations](skills/design-variations/SKILL.md) | Makes 1 to 3 truly different design options, each with its own idea, and keeps them from looking AI-made. |
 | [prototype-builder](skills/prototype-builder/SKILL.md) | Builds a clickable prototype of a flow for the devices you pick, at low, mid or high fidelity, in HTML, Figma or Paper. |
@@ -106,6 +108,12 @@ Both start from the same outline, so they tell the same story.
 | [interview-practice-coach](skills/interview-practice-coach/SKILL.md) | Runs mock interviews one question at a time, with STAR feedback. |
 | [design-challenge-prep](skills/design-challenge-prep/SKILL.md) | Practice for whiteboard, take-home and portfolio presentation challenges. |
 
+### Job search
+
+| Skill | What it does |
+|---|---|
+| [job-tracker-email-sync](skills/job-tracker-email-sync/SKILL.md) | Reads your inbox for application confirmations, interview invites and rejections, and keeps your job tracker up to date. |
+
 ### Writing
 
 | Skill | What it does |
@@ -122,6 +130,7 @@ Both start from the same outline, so they tell the same story.
 
 | Skill | What it does |
 |---|---|
+| [client-performance-review](skills/client-performance-review/SKILL.md) | Reviews a client's workout data and writes up estimated maxes, next loads, exercise ideas and questions to ask. |
 | [workout-programmer](skills/workout-programmer/SKILL.md) | Plans 4 to 6 week training blocks for friends and clients, with injury workarounds. |
 
 ## Using them
